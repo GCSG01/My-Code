@@ -2,69 +2,76 @@
 using namespace std;
 const int N=5e5+5;
 int n,m,q;
-vector<array<int,3>>e;
-vector<int>g[N],G[N];
-int fa[N],tot;
+int f[N],cnt;
+int dep[N],fa[N][21],st[N][21];
+int mx[N],w[N];
 int val[N];
-int dfn[N],dfntot,out[N];
-int mx[N],dep[N];
-int st[22][N];
-int sf[22][N];
-int find(int x){return fa[x]==x?x:fa[x]=find(fa[x]);}
-void kruskal(){
-	sort(e.begin(),e.end(),[](auto A,auto B){
-		return A[2]<B[2];
-	});
-	for(int i=1;i<=n;i++)fa[i]=i;
-	tot=n;
-	auto add=[](int u,int v){G[u].push_back(v),G[v].push_back(u);};
-	for(auto [u,v,w]:e){
-		u=find(u),v=find(v);
-		if(u==v)continue;
-		val[++tot]=w,fa[u]=fa[v]=fa[tot]=tot,add(u,tot),add(v,tot);
-	}
+array<int,3>e[N];
+vector<int>g[N],G[N];
+int find(int x){
+	return f[x]==x?x:f[x]=find(f[x]);
 }
-void dfs(int x,int fa){
-	dfn[x]=++dfntot,dep[x]=dep[fa]+1,mx[x]=x,sf[0][x]=fa;
-	for(int y:G[x])
-		if(y!=fa)
-			dfs(y,x),mx[x]=val[mx[y]]>val[mx[x]]?mx[y]:mx[x];
-	for(int y:g[x])
-		if(val[y]>val[mx[x]])
-			mx[x]=y;
-	out[x]=dfntot;
-}
-void build(){
-	for(int i=1;i<=tot;i++)st[0][i]=mx[i];
-	for(int i=1;i<=20;i++)
-		for(int j=1;j<=tot;j++)
-			st[i][j]=st[i-1][st[i-1][j]],sf[i][j]=sf[i-1][sf[i-1][j]];
+inline void merge(int x,int y){
+	f[find(x)]=find(y);
 }
 int LCA(int x,int y){
 	if(dep[x]<dep[y])swap(x,y);
 	for(int i=20;i>=0;i--)
-		if(dep[sf[i][x]]>=dep[y])
-			x=sf[i][x];
+		if(dep[fa[x][i]]>=dep[y])
+			x=fa[x][i];
 	if(x==y)return x;
-	for(int i=20;i>=1;i--)
-		if(sf[i][x]!=sf[i][y])
-			x=sf[i][x],y=sf[i][y];
-	return sf[0][x];
+	for(int i=20;i>=0;i--)
+		if(fa[x][i]!=fa[y][i])
+			x=fa[x][i],y=fa[y][i];
+	return fa[x][0];
 }
-signed main(){
+void dfs(int x,int ffa){
+	fa[x][0]=ffa,dep[x]=dep[ffa]+1;
+	for(int y:G[x])
+		if(y!=ffa)dfs(y,x);
+}
+int main(){
 	ios::sync_with_stdio(0);cin.tie(0);
 	cin>>n>>m>>q;
+	for(int i=1;i<=n;i++)f[i]=i,mx[i]=w[i]=i;
 	for(int i=1,u,v;i<=m;i++)
-		cin>>u>>v,g[u].push_back(v),g[v].push_back(u),e.push_back({u,v,max(u,v)});
-	kruskal();
-	dfs(tot,0);
-	build();
+		cin>>u>>v,e[i]={u,v,max(u,v)},g[u].push_back(v),g[v].push_back(u);
+	sort(e+1,e+m+1,[](auto A,auto B){return A[2]<B[2];});
+	for(int x=1;x<=n;x++){
+		for(auto y:g[x])
+			if(y<x)mx[x]=max(mx[x],w[find(y)]);
+			else mx[x]=max(mx[x],y);
+		w[x]=mx[x];
+		for(auto y:g[x])
+			if(y<x&&find(x)!=find(y))
+				w[find(y)]=max(w[find(y)],w[find(x)]),merge(x,y);
+		st[x][0]=mx[x];
+	}
+	cnt=n;
+	auto add=[](int u,int v){G[u].push_back(v),G[v].push_back(u);};
+	for(int i=1;i<=n;i++)f[i]=i;
+	for(int i=1;i<=m;i++)
+		if(find(e[i][0])!=find(e[i][1])){
+			int fu=find(e[i][0]),fv=find(e[i][1]);
+			cnt++,f[cnt]=cnt,add(cnt,fu),add(cnt,fv),val[cnt]=e[i][2];
+			merge(e[i][0],cnt),merge(e[i][1],cnt);
+		}
+	dfs(cnt,0);
+	for(int i=1;i<=20;i++){
+		for(int j=1;j<=cnt;j++)
+			fa[j][i]=fa[fa[j][i-1]][i-1];
+		for(int j=1;j<=n;j++)
+			st[j][i]=st[st[j][i-1]][i-1];
+	}
 	while(q--){
-		int s,t;cin>>s>>t;
-		int mx=val[LCA(s,t)],ans=0;
-		for(int i=20;i>=0;i--)
-			if(st[i][s]&&val[st[i][s]]<mx)
-				s=st[i][s],ans+=(1<<i);
-		cout<<(ans+1)<<"\n";
+		int x,y;cin>>x>>y;
+		int mx=val[LCA(x,y)],ans=1;
+		if(x<mx){
+			for(int k=20;k>=0;k--)
+				if(st[x][k]&&st[x][k]<mx)
+					ans+=1<<k,x=st[x][k];
+			ans++;
+		}
+		cout<<ans<<"\n";
 	}
 }

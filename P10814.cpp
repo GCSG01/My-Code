@@ -12,7 +12,7 @@ int n,m;
 struct node{
 	int y,id,op;
 };
-vector<node>p[N];
+vector<node>e[N];
 int tr[N];
 inline int lowbit(int x){return x&-x;}
 void add(int x){
@@ -27,10 +27,10 @@ signed main(){
 	rd(n),rd(m);
 	for(int i=1;i<=n;i++)rd(a[i]);
 	for(int i=1,l,r,x;i<=m;i++)
-		rd(l),rd(r),rd(x),p[l-1].push_back({x,i,-1}),p[r].push_back({x,i,1});
+		rd(l),rd(r),rd(x),e[l-1].push_back({x,i,-1}),e[r].push_back({x,i,1});
 	for(int i=1;i<=n;i++){
 		add(a[i]);
-		for(auto j:p[i])
+		for(auto j:e[i])
 			ans[j.id]+=query(j.y)*j.op;
 	}
 	for(int i=1;i<=m;i++)cout<<ans[i]<<"\n";
