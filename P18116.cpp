@@ -4,7 +4,7 @@ using namespace std;
 const int N=5e5+5;
 int T,n,q,a[N],x[N];
 array<int,4>g[N];
-int Ans[N];
+int ansnow[N];
 int pres[N],sum[N];
 int baoli();
 int solve();

@@ -7,7 +7,7 @@ void rd(int &x){
 	while(c>='0'&&c<='9')x=x*10+c-'0',c=getchar_unlocked();
 }
 const int N=2e6+5;
-int a[N],ans[N];
+int a[N],Ans[N];
 int n,m;
 struct node{
 	int y,id,op;
@@ -31,7 +31,7 @@ signed main(){
 	for(int i=1;i<=n;i++){
 		add(a[i]);
 		for(auto j:e[i])
-			ans[j.id]+=query(j.y)*j.op;
+			Ans[j.id]+=query(j.y)*j.op;
 	}
-	for(int i=1;i<=m;i++)cout<<ans[i]<<"\n";
+	for(int i=1;i<=m;i++)cout<<Ans[i]<<"\n";
 }

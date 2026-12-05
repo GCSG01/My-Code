@@ -3,7 +3,7 @@ using namespace std;
 const int N=2e5+5;
 int n,m,q;
 vector<array<int,3>>g;
-int Ans[N];
+int ansnow[N];
 vector<int>G[2][N*2];
 int tot,fa[N*2],val[2][N*2];
 int dfn[2][N*2],out[2][N*2],dfntot;
@@ -62,7 +62,7 @@ signed main(){
 	kruskal(1);//最小瓶颈,E 走
 	for(int i=1;i<=q;i++){
 		int s,e,l,r;cin>>s>>e>>l>>r,s++,e++,l++,r++;
-		if(s<l||e>r){Ans[i]=0;continue;}
+		if(s<l||e>r){ansnow[i]=0;continue;}
 		for(int i=20;i>=0;i--)
 			if(val[0][fat[0][s][i]]>=l)
 				s=fat[0][s][i];
@@ -79,8 +79,8 @@ signed main(){
 	for(int i=1;i<n*2;i++){
 		if(add[i])bit.add(add[i],1);
 		for(auto [y,fl,j]:ev[i])
-			Ans[j]+=bit.query(y)*fl;
+			ansnow[j]+=bit.query(y)*fl;
 	}
 	for(int i=1;i<=q;i++)
-		cout<<(Ans[i]>0)<<"\n";
+		cout<<(ansnow[i]>0)<<"\n";
 }
