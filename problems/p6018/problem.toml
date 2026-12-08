@@ -1,0 +1,10 @@
+title = "[Ynoi2010] Fusion tree"
+
+[[source]]
+platform = "luogu"
+id = "P6018"
+url = "https://www.luogu.com.cn/problem/P6018"
+difficulty = "7"
+
+[solutions.std]
+main = true

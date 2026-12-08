@@ -1,0 +1,10 @@
+title = "[JOISC 2020] 治療計画"
+
+[[source]]
+platform = "luogu"
+id = "P7214"
+url = "https://www.luogu.com.cn/problem/P7214"
+difficulty = "8"
+
+[solutions.std]
+main = true

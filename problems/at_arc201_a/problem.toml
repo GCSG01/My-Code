@@ -1,0 +1,10 @@
+title = "A. CatCoder Double Contest"
+
+[[source]]
+platform = "atcoder"
+id = "arc201_a"
+url = "https://atcoder.jp/contests/arc201/tasks/arc201_a"
+difficulty = "797"
+
+[solutions.std]
+main = true

@@ -1,0 +1,11 @@
+title = "Greedy Shopping"
+tags = ["binary search", "data structures", "divide and conquer", "greedy", "implementation"]
+
+[[source]]
+platform = "codeforces"
+id = "1439C"
+url = "https://codeforces.com/contest/1439/problem/C"
+difficulty = "2600"
+
+[solutions.std]
+main = true

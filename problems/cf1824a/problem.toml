@@ -1,0 +1,11 @@
+title = "LuoTianyi and the Show"
+tags = ["greedy", "implementation"]
+
+[[source]]
+platform = "codeforces"
+id = "1824A"
+url = "https://codeforces.com/contest/1824/problem/A"
+difficulty = "1400"
+
+[solutions.std]
+main = true

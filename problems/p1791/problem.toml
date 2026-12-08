@@ -1,0 +1,10 @@
+title = "[国家集训队] 人员雇佣"
+
+[[source]]
+platform = "luogu"
+id = "P1791"
+url = "https://www.luogu.com.cn/problem/P1791"
+difficulty = "7"
+
+[solutions.std]
+main = true

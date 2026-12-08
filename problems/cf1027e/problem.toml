@@ -1,0 +1,14 @@
+title = "Inverse Coloring"
+tags = ["combinatorics", "dp", "math"]
+
+[[source]]
+platform = "codeforces"
+id = "1027E"
+url = "https://codeforces.com/contest/1027/problem/E"
+difficulty = "2100"
+
+[limits]
+time = "2s"
+memory = "256MB"
+input = ""
+output = ""

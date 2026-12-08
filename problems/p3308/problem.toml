@@ -1,0 +1,10 @@
+title = "[SDOI2014] LIS"
+
+[[source]]
+platform = "luogu"
+id = "P3308"
+url = "https://www.luogu.com.cn/problem/P3308"
+difficulty = "7"
+
+[solutions.std]
+main = true

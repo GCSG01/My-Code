@@ -1,0 +1,9 @@
+title = "F. K inversions"
+
+[[source]]
+platform = "atcoder"
+id = "utpc2022_f"
+url = "https://atcoder.jp/contests/utpc2022/tasks/utpc2022_f"
+
+[solutions.std]
+main = true

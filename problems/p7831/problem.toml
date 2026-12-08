@@ -1,0 +1,10 @@
+title = "[CCO 2021] Travelling Merchant"
+
+[[source]]
+platform = "luogu"
+id = "P7831"
+url = "https://www.luogu.com.cn/problem/P7831"
+difficulty = "7"
+
+[solutions.std]
+main = true

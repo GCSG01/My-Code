@@ -1,0 +1,10 @@
+title = "[TOPC 2024] Fibonacci Lucky Numbers"
+
+[[source]]
+platform = "luogu"
+id = "P15910"
+url = "https://www.luogu.com.cn/problem/P15910"
+difficulty = "5"
+
+[solutions.std]
+main = true

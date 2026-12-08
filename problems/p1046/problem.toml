@@ -1,0 +1,10 @@
+title = "[NOIP 2005 普及组] 陶陶摘苹果"
+
+[[source]]
+platform = "luogu"
+id = "P1046"
+url = "https://www.luogu.com.cn/problem/P1046"
+difficulty = "1"
+
+[solutions.std]
+main = true

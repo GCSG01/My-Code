@@ -1,0 +1,10 @@
+title = "E. Modulo Pairing"
+
+[[source]]
+platform = "atcoder"
+id = "agc032_e"
+url = "https://atcoder.jp/contests/agc032/tasks/agc032_e"
+difficulty = "3402"
+
+[solutions.std]
+main = true

@@ -1,0 +1,11 @@
+title = "Capitalism"
+tags = ["constructive algorithms", "dfs and similar", "graphs", "shortest paths"]
+
+[[source]]
+platform = "codeforces"
+id = "1450E"
+url = "https://codeforces.com/contest/1450/problem/E"
+difficulty = "2700"
+
+[solutions.std]
+main = true

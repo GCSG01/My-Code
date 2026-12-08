@@ -1,0 +1,10 @@
+title = "[JAG 2026 Summer Camp #2] Vibe Coding"
+
+[[source]]
+platform = "luogu"
+id = "P17546"
+url = "https://www.luogu.com.cn/problem/P17546"
+difficulty = "7"
+
+[solutions.std]
+main = true

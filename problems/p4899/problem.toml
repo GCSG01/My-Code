@@ -1,0 +1,10 @@
+title = "[IOI 2018] werewolf 狼人"
+
+[[source]]
+platform = "luogu"
+id = "P4899"
+url = "https://www.luogu.com.cn/problem/P4899"
+difficulty = "7"
+
+[solutions.std]
+main = true

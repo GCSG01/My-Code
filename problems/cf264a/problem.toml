@@ -1,0 +1,11 @@
+title = "Escape from Stones"
+tags = ["constructive algorithms", "data structures", "implementation", "two pointers"]
+
+[[source]]
+platform = "codeforces"
+id = "264A"
+url = "https://codeforces.com/contest/264/problem/A"
+difficulty = "1200"
+
+[solutions.std]
+main = true

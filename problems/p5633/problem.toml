@@ -1,0 +1,10 @@
+title = "最小度限制生成树"
+
+[[source]]
+platform = "luogu"
+id = "P5633"
+url = "https://www.luogu.com.cn/problem/P5633"
+difficulty = "7"
+
+[solutions.std]
+main = true

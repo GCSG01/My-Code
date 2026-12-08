@@ -1,0 +1,10 @@
+title = "[SCOI2016] 幸运数字"
+
+[[source]]
+platform = "luogu"
+id = "P3292"
+url = "https://www.luogu.com.cn/problem/P3292"
+difficulty = "7"
+
+[solutions.std]
+main = true

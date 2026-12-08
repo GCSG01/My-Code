@@ -1,0 +1,10 @@
+title = "[NOI2019] 序列"
+
+[[source]]
+platform = "luogu"
+id = "P5470"
+url = "https://www.luogu.com.cn/problem/P5470"
+difficulty = "8"
+
+[solutions.std]
+main = true

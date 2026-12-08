@@ -1,0 +1,10 @@
+title = "[BJOI2018] 治疗之雨"
+
+[[source]]
+platform = "luogu"
+id = "P4457"
+url = "https://www.luogu.com.cn/problem/P4457"
+difficulty = "7"
+
+[solutions.std]
+main = true

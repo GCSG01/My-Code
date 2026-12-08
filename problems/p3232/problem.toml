@@ -1,0 +1,10 @@
+title = "[HNOI2013 / JSOI2013] 游走"
+
+[[source]]
+platform = "luogu"
+id = "P3232"
+url = "https://www.luogu.com.cn/problem/P3232"
+difficulty = "7"
+
+[solutions.std]
+main = true

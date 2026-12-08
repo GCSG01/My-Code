@@ -1,0 +1,10 @@
+title = "[CERC2019] Zeldain Garden"
+
+[[source]]
+platform = "luogu"
+id = "P9611"
+url = "https://www.luogu.com.cn/problem/P9611"
+difficulty = "4"
+
+[solutions.std]
+main = true

@@ -1,0 +1,10 @@
+title = "Number Operating (Easy Version)"
+tags = ["binary search", "bitmasks", "brute force", "greedy"]
+
+[[source]]
+platform = "codeforces"
+id = "2277D1"
+url = "https://codeforces.com/contest/2277/problem/D1"
+
+[solutions.std]
+main = true

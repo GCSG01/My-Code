@@ -1,0 +1,10 @@
+title = "[JOIST 2024] 滑雪 2 / Ski 2"
+
+[[source]]
+platform = "luogu"
+id = "P10432"
+url = "https://www.luogu.com.cn/problem/P10432"
+difficulty = "7"
+
+[solutions.std]
+main = true

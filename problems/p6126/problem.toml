@@ -1,0 +1,10 @@
+title = "[JSOI2012] 始祖鸟"
+
+[[source]]
+platform = "luogu"
+id = "P6126"
+url = "https://www.luogu.com.cn/problem/P6126"
+difficulty = "7"
+
+[solutions.std]
+main = true

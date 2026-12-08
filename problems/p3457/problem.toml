@@ -1,0 +1,10 @@
+title = "[POI 2007] POW-The Flood"
+
+[[source]]
+platform = "luogu"
+id = "P3457"
+url = "https://www.luogu.com.cn/problem/P3457"
+difficulty = "5"
+
+[solutions.std]
+main = true

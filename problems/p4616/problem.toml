@@ -1,0 +1,10 @@
+title = "[COCI 2017/2018 #5] Pictionary"
+
+[[source]]
+platform = "luogu"
+id = "P4616"
+url = "https://www.luogu.com.cn/problem/P4616"
+difficulty = "5"
+
+[solutions.std]
+main = true

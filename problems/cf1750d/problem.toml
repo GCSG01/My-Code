@@ -1,0 +1,11 @@
+title = "Count GCD"
+tags = ["combinatorics", "math", "number theory"]
+
+[[source]]
+platform = "codeforces"
+id = "1750D"
+url = "https://codeforces.com/contest/1750/problem/D"
+difficulty = "1800"
+
+[solutions.std]
+main = true

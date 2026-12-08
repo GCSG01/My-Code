@@ -1,0 +1,10 @@
+title = "[JOI 2022 Final] 让我们赢得选举 / Let's Win the Election"
+
+[[source]]
+platform = "luogu"
+id = "P8162"
+url = "https://www.luogu.com.cn/problem/P8162"
+difficulty = "6"
+
+[solutions.std]
+main = true

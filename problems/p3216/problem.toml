@@ -1,0 +1,10 @@
+title = "[HNOI2011] 数学作业"
+
+[[source]]
+platform = "luogu"
+id = "P3216"
+url = "https://www.luogu.com.cn/problem/P3216"
+difficulty = "5"
+
+[solutions.std]
+main = true

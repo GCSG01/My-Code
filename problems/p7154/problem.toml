@@ -1,0 +1,10 @@
+title = "[USACO20DEC] Sleeping Cows P"
+
+[[source]]
+platform = "luogu"
+id = "P7154"
+url = "https://www.luogu.com.cn/problem/P7154"
+difficulty = "6"
+
+[solutions.std]
+main = true

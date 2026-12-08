@@ -1,0 +1,10 @@
+title = "[SDOI2011] 计算器"
+
+[[source]]
+platform = "luogu"
+id = "P2485"
+url = "https://www.luogu.com.cn/problem/P2485"
+difficulty = "5"
+
+[solutions.std]
+main = true

@@ -1,0 +1,10 @@
+title = "【模板】可持久化并查集"
+
+[[source]]
+platform = "luogu"
+id = "P3402"
+url = "https://www.luogu.com.cn/problem/P3402"
+difficulty = "6"
+
+[solutions.std]
+main = true

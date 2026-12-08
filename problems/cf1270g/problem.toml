@@ -1,0 +1,11 @@
+title = "Subset with Zero Sum"
+tags = ["constructive algorithms", "dfs and similar", "graphs", "math"]
+
+[[source]]
+platform = "codeforces"
+id = "1270G"
+url = "https://codeforces.com/contest/1270/problem/G"
+difficulty = "2700"
+
+[solutions.std]
+main = true

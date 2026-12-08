@@ -1,0 +1,10 @@
+title = "[SCOI2014] 方伯伯的玉米田"
+
+[[source]]
+platform = "luogu"
+id = "P3287"
+url = "https://www.luogu.com.cn/problem/P3287"
+difficulty = "6"
+
+[solutions.std]
+main = true

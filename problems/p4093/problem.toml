@@ -1,0 +1,10 @@
+title = "[HEOI2016/TJOI2016] 序列"
+
+[[source]]
+platform = "luogu"
+id = "P4093"
+url = "https://www.luogu.com.cn/problem/P4093"
+difficulty = "7"
+
+[solutions.std]
+main = true

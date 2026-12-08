@@ -1,0 +1,10 @@
+title = "[POI 2011] MET-Meteors"
+
+[[source]]
+platform = "luogu"
+id = "P3527"
+url = "https://www.luogu.com.cn/problem/P3527"
+difficulty = "7"
+
+[solutions.std]
+main = true

@@ -1,0 +1,10 @@
+title = "F. Make them monochrome"
+
+[[source]]
+platform = "atcoder"
+id = "abc484_f"
+url = "https://atcoder.jp/contests/abc484/tasks/abc484_f"
+difficulty = "1280"
+
+[solutions.std]
+main = true

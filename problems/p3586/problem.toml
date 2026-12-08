@@ -1,0 +1,10 @@
+title = "[POI 2015 R2] 物流 Logistics"
+
+[[source]]
+platform = "luogu"
+id = "P3586"
+url = "https://www.luogu.com.cn/problem/P3586"
+difficulty = "6"
+
+[solutions.std]
+main = true

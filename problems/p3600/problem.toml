@@ -1,0 +1,10 @@
+title = "随机数生成器"
+
+[[source]]
+platform = "luogu"
+id = "P3600"
+url = "https://www.luogu.com.cn/problem/P3600"
+difficulty = "7"
+
+[solutions.std]
+main = true

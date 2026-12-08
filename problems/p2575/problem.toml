@@ -1,0 +1,10 @@
+title = "高手过招"
+
+[[source]]
+platform = "luogu"
+id = "P2575"
+url = "https://www.luogu.com.cn/problem/P2575"
+difficulty = "6"
+
+[solutions.std]
+main = true

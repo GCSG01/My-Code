@@ -1,0 +1,10 @@
+title = "小清新人渣的本愿"
+
+[[source]]
+platform = "luogu"
+id = "P3674"
+url = "https://www.luogu.com.cn/problem/P3674"
+difficulty = "7"
+
+[solutions.std]
+main = true

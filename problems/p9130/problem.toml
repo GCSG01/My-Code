@@ -1,0 +1,10 @@
+title = "[USACO23FEB] Hungry Cow P"
+
+[[source]]
+platform = "luogu"
+id = "P9130"
+url = "https://www.luogu.com.cn/problem/P9130"
+difficulty = "7"
+
+[solutions.std]
+main = true

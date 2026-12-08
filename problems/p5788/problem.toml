@@ -1,0 +1,10 @@
+title = "【模板】单调栈"
+
+[[source]]
+platform = "luogu"
+id = "P5788"
+url = "https://www.luogu.com.cn/problem/P5788"
+difficulty = "3"
+
+[solutions.std]
+main = true

@@ -1,0 +1,10 @@
+title = "[Ynoi2018] 五彩斑斓的世界"
+
+[[source]]
+platform = "luogu"
+id = "P4117"
+url = "https://www.luogu.com.cn/problem/P4117"
+difficulty = "8"
+
+[solutions.std]
+main = true

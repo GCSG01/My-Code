@@ -1,0 +1,10 @@
+title = "[省选联考 2021 A 卷] 矩阵游戏"
+
+[[source]]
+platform = "luogu"
+id = "P7515"
+url = "https://www.luogu.com.cn/problem/P7515"
+difficulty = "7"
+
+[solutions.std]
+main = true

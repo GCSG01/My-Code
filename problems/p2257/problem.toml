@@ -1,0 +1,10 @@
+title = "YY的GCD"
+
+[[source]]
+platform = "luogu"
+id = "P2257"
+url = "https://www.luogu.com.cn/problem/P2257"
+difficulty = "6"
+
+[solutions.std]
+main = true

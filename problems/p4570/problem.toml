@@ -1,0 +1,10 @@
+title = "[BJWC2011] 元素"
+
+[[source]]
+platform = "luogu"
+id = "P4570"
+url = "https://www.luogu.com.cn/problem/P4570"
+difficulty = "6"
+
+[solutions.std]
+main = true

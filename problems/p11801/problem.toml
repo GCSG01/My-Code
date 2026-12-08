@@ -1,0 +1,10 @@
+title = "【MX-X9-T5】『GROI-R3』Star Trip"
+
+[[source]]
+platform = "luogu"
+id = "P11801"
+url = "https://www.luogu.com.cn/problem/P11801"
+difficulty = "6"
+
+[solutions.std]
+main = true

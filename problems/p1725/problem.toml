@@ -1,0 +1,10 @@
+title = "琪露诺"
+
+[[source]]
+platform = "luogu"
+id = "P1725"
+url = "https://www.luogu.com.cn/problem/P1725"
+difficulty = "4"
+
+[solutions.std]
+main = true

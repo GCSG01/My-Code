@@ -1,0 +1,10 @@
+title = "[CSP-S 2025] 员工招聘"
+
+[[source]]
+platform = "luogu"
+id = "P14364"
+url = "https://www.luogu.com.cn/problem/P14364"
+difficulty = "7"
+
+[solutions.std]
+main = true

@@ -1,0 +1,10 @@
+title = "[JLOI2015] 骗我呢"
+
+[[source]]
+platform = "luogu"
+id = "P3266"
+url = "https://www.luogu.com.cn/problem/P3266"
+difficulty = "7"
+
+[solutions.std]
+main = true

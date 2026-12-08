@@ -1,0 +1,10 @@
+title = "[SDOI2015] 约数个数和"
+
+[[source]]
+platform = "luogu"
+id = "P3327"
+url = "https://www.luogu.com.cn/problem/P3327"
+difficulty = "7"
+
+[solutions.std]
+main = true

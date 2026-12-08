@@ -1,0 +1,10 @@
+title = "[HNOI2009] 梦幻布丁"
+
+[[source]]
+platform = "luogu"
+id = "P3201"
+url = "https://www.luogu.com.cn/problem/P3201"
+difficulty = "5"
+
+[solutions.std]
+main = true

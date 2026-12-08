@@ -1,0 +1,10 @@
+title = "[ZJOI2010] 基站选址"
+
+[[source]]
+platform = "luogu"
+id = "P2605"
+url = "https://www.luogu.com.cn/problem/P2605"
+difficulty = "6"
+
+[solutions.std]
+main = true

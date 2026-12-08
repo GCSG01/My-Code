@@ -1,0 +1,10 @@
+title = "[THUPC 2026 决赛] 流光解密"
+
+[[source]]
+platform = "luogu"
+id = "P16536"
+url = "https://www.luogu.com.cn/problem/P16536"
+difficulty = "5"
+
+[solutions.std]
+main = true

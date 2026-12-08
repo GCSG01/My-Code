@@ -1,0 +1,10 @@
+title = "[BJWC2011] 最小三角形"
+
+[[source]]
+platform = "luogu"
+id = "P4423"
+url = "https://www.luogu.com.cn/problem/P4423"
+difficulty = "7"
+
+[solutions.std]
+main = true

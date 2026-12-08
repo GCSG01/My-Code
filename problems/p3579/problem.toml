@@ -1,0 +1,10 @@
+title = "[POI 2014] PAN-Solar Panels"
+
+[[source]]
+platform = "luogu"
+id = "P3579"
+url = "https://www.luogu.com.cn/problem/P3579"
+difficulty = "5"
+
+[solutions.std]
+main = true

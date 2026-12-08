@@ -1,0 +1,10 @@
+title = "[NOI2018] 归程"
+
+[[source]]
+platform = "luogu"
+id = "P4768"
+url = "https://www.luogu.com.cn/problem/P4768"
+difficulty = "6"
+
+[solutions.std]
+main = true

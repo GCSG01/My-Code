@@ -1,0 +1,19 @@
+{
+  "configurations": [
+    {
+      "MIMode": "gdb",
+      "args": [],
+      "cwd": "${fileDirname}",
+      "environment": [],
+      "externalConsole": false,
+      "miDebuggerPath": "/usr/bin/gdb",
+      "name": "XCPC: Debug C++ (GDB)",
+      "preLaunchTask": "XCPC: Build C++",
+      "program": "/home/kre/.cache/xcpc/debug/${fileBasenameNoExtension}",
+      "request": "launch",
+      "stopAtEntry": false,
+      "type": "cppdbg"
+    }
+  ],
+  "version": "0.2.0"
+}

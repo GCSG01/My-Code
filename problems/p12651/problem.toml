@@ -1,0 +1,10 @@
+title = "[KOI 2024 Round 2] 最大异或"
+
+[[source]]
+platform = "luogu"
+id = "P12651"
+url = "https://www.luogu.com.cn/problem/P12651"
+difficulty = "5"
+
+[solutions.std]
+main = true

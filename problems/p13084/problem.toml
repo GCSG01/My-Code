@@ -1,0 +1,10 @@
+title = "[NOISG 2017] I want to be the very best too! / 宝可梦大师"
+
+[[source]]
+platform = "luogu"
+id = "P13084"
+url = "https://www.luogu.com.cn/problem/P13084"
+difficulty = "6"
+
+[solutions.std]
+main = true

@@ -1,0 +1,10 @@
+title = "[CEOI 2010] pin (day2)"
+
+[[source]]
+platform = "luogu"
+id = "P6521"
+url = "https://www.luogu.com.cn/problem/P6521"
+difficulty = "5"
+
+[solutions.std]
+main = true

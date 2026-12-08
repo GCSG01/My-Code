@@ -1,0 +1,10 @@
+title = "[USACO16DEC] Robotic Cow Herd P"
+
+[[source]]
+platform = "luogu"
+id = "P2541"
+url = "https://www.luogu.com.cn/problem/P2541"
+difficulty = "7"
+
+[solutions.std]
+main = true

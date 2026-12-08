@@ -1,0 +1,10 @@
+title = "[VKOSHP 2024] Classics"
+
+[[source]]
+platform = "luogu"
+id = "P13968"
+url = "https://www.luogu.com.cn/problem/P13968"
+difficulty = "5"
+
+[solutions.std]
+main = true

@@ -1,0 +1,10 @@
+title = "[十二省联考 2019] 异或粽子"
+
+[[source]]
+platform = "luogu"
+id = "P5283"
+url = "https://www.luogu.com.cn/problem/P5283"
+difficulty = "7"
+
+[solutions.std]
+main = true

@@ -1,0 +1,10 @@
+title = "[USACO18DEC] The Cow Gathering P"
+
+[[source]]
+platform = "luogu"
+id = "P5157"
+url = "https://www.luogu.com.cn/problem/P5157"
+difficulty = "7"
+
+[solutions.std]
+main = true

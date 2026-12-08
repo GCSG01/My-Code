@@ -1,0 +1,10 @@
+title = "[SDOI2009] HH 的项链"
+
+[[source]]
+platform = "luogu"
+id = "P1972"
+url = "https://www.luogu.com.cn/problem/P1972"
+difficulty = "5"
+
+[solutions.std]
+main = true

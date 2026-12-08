@@ -1,0 +1,10 @@
+title = "[CTSC1999] 家园 / 星际转移问题"
+
+[[source]]
+platform = "luogu"
+id = "P2754"
+url = "https://www.luogu.com.cn/problem/P2754"
+difficulty = "7"
+
+[solutions.std]
+main = true

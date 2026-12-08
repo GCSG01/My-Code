@@ -1,0 +1,10 @@
+title = "「RiOI-3」变换，反演"
+
+[[source]]
+platform = "luogu"
+id = "P9920"
+url = "https://www.luogu.com.cn/problem/P9920"
+difficulty = "8"
+
+[solutions.std]
+main = true

@@ -1,0 +1,10 @@
+title = "[YDOI R1] whk"
+
+[[source]]
+platform = "luogu"
+id = "P10184"
+url = "https://www.luogu.com.cn/problem/P10184"
+difficulty = "4"
+
+[solutions.std]
+main = true

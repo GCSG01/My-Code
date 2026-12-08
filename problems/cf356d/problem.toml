@@ -1,0 +1,11 @@
+title = "Bags and Coins"
+tags = ["bitmasks", "constructive algorithms", "dp", "greedy"]
+
+[[source]]
+platform = "codeforces"
+id = "356D"
+url = "https://codeforces.com/contest/356/problem/D"
+difficulty = "2700"
+
+[solutions.std]
+main = true

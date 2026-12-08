@@ -1,0 +1,10 @@
+title = "「DLESS-2」XOR and Even"
+
+[[source]]
+platform = "luogu"
+id = "P12827"
+url = "https://www.luogu.com.cn/problem/P12827"
+difficulty = "7"
+
+[solutions.std]
+main = true

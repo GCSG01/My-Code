@@ -1,0 +1,10 @@
+title = "[HEOI2016/TJOI2016] 排序"
+
+[[source]]
+platform = "luogu"
+id = "P2824"
+url = "https://www.luogu.com.cn/problem/P2824"
+difficulty = "6"
+
+[solutions.std]
+main = true

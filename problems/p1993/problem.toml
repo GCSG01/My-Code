@@ -1,0 +1,10 @@
+title = "小 K 的农场"
+
+[[source]]
+platform = "luogu"
+id = "P1993"
+url = "https://www.luogu.com.cn/problem/P1993"
+difficulty = "4"
+
+[solutions.std]
+main = true

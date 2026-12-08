@@ -1,0 +1,10 @@
+title = "【MX-X26-T4】「Cfz Round 7」breakfast"
+
+[[source]]
+platform = "luogu"
+id = "P15868"
+url = "https://www.luogu.com.cn/problem/P15868"
+difficulty = "5"
+
+[solutions.std]
+main = true

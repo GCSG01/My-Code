@@ -1,0 +1,10 @@
+title = "Canines Canines Paws Claws"
+
+[[source]]
+platform = "luogu"
+id = "P17180"
+url = "https://www.luogu.com.cn/problem/P17180"
+difficulty = "6"
+
+[solutions.std]
+main = true

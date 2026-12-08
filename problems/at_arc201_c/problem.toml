@@ -1,0 +1,10 @@
+title = "C. Prefix Covering"
+
+[[source]]
+platform = "atcoder"
+id = "arc201_c"
+url = "https://atcoder.jp/contests/arc201/tasks/arc201_c"
+difficulty = "1789"
+
+[solutions.std]
+main = true

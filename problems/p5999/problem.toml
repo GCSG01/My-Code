@@ -1,0 +1,10 @@
+title = "[CEOI 2016] kangaroo"
+
+[[source]]
+platform = "luogu"
+id = "P5999"
+url = "https://www.luogu.com.cn/problem/P5999"
+difficulty = "6"
+
+[solutions.std]
+main = true

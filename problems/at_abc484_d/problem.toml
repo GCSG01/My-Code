@@ -1,0 +1,10 @@
+title = "D. Move One Card Left"
+
+[[source]]
+platform = "atcoder"
+id = "abc484_d"
+url = "https://atcoder.jp/contests/abc484/tasks/abc484_d"
+difficulty = "938"
+
+[solutions.std]
+main = true

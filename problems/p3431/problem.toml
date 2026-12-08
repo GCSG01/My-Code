@@ -1,0 +1,10 @@
+title = "[POI 2005] AUT-The Bus"
+
+[[source]]
+platform = "luogu"
+id = "P3431"
+url = "https://www.luogu.com.cn/problem/P3431"
+difficulty = "5"
+
+[solutions.std]
+main = true

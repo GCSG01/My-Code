@@ -1,0 +1,10 @@
+title = "[LBA-OI R5 C] 卿即终解"
+
+[[source]]
+platform = "luogu"
+id = "P17433"
+url = "https://www.luogu.com.cn/problem/P17433"
+difficulty = "5"
+
+[solutions.std]
+main = true

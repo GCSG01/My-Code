@@ -1,0 +1,10 @@
+title = "[PA 2022] Nawiasowe podziały"
+
+[[source]]
+platform = "luogu"
+id = "P9266"
+url = "https://www.luogu.com.cn/problem/P9266"
+difficulty = "8"
+
+[solutions.std]
+main = true

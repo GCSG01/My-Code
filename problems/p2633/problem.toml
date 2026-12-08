@@ -1,0 +1,10 @@
+title = "Count on a tree"
+
+[[source]]
+platform = "luogu"
+id = "P2633"
+url = "https://www.luogu.com.cn/problem/P2633"
+difficulty = "6"
+
+[solutions.std]
+main = true

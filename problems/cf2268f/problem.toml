@@ -1,0 +1,11 @@
+title = "Deglado"
+tags = ["constructive algorithms"]
+
+[[source]]
+platform = "codeforces"
+id = "2268F"
+url = "https://codeforces.com/contest/2268/problem/F"
+difficulty = "3500"
+
+[solutions.std]
+main = true

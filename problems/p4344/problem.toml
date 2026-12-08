@@ -1,0 +1,10 @@
+title = "[SHOI2015] 脑洞治疗仪"
+
+[[source]]
+platform = "luogu"
+id = "P4344"
+url = "https://www.luogu.com.cn/problem/P4344"
+difficulty = "6"
+
+[solutions.std]
+main = true

@@ -1,0 +1,10 @@
+title = "[HEOI2015] 小 Z 的房间"
+
+[[source]]
+platform = "luogu"
+id = "P4111"
+url = "https://www.luogu.com.cn/problem/P4111"
+difficulty = "7"
+
+[solutions.std]
+main = true

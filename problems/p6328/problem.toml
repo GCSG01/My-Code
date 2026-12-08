@@ -1,0 +1,10 @@
+title = "我是仙人掌"
+
+[[source]]
+platform = "luogu"
+id = "P6328"
+url = "https://www.luogu.com.cn/problem/P6328"
+difficulty = "5"
+
+[solutions.std]
+main = true

@@ -1,0 +1,10 @@
+title = "[ICPC 2019 Nanjing R] Digital Path"
+
+[[source]]
+platform = "luogu"
+id = "P17701"
+url = "https://www.luogu.com.cn/problem/P17701"
+difficulty = "4"
+
+[solutions.std]
+main = true

@@ -1,0 +1,10 @@
+title = "[THUPC 2024 决赛] 排列游戏"
+
+[[source]]
+platform = "luogu"
+id = "P10547"
+url = "https://www.luogu.com.cn/problem/P10547"
+difficulty = "7"
+
+[solutions.std]
+main = true

@@ -1,0 +1,11 @@
+title = "Group Projects"
+tags = ["dp"]
+
+[[source]]
+platform = "codeforces"
+id = "626F"
+url = "https://codeforces.com/contest/626/problem/F"
+difficulty = "2400"
+
+[solutions.std]
+main = true

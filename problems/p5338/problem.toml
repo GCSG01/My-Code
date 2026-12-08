@@ -1,0 +1,10 @@
+title = "[TJOI2019] 甲苯先生的滚榜"
+
+[[source]]
+platform = "luogu"
+id = "P5338"
+url = "https://www.luogu.com.cn/problem/P5338"
+difficulty = "5"
+
+[solutions.std]
+main = true

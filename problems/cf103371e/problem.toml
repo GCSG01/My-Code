@@ -1,0 +1,9 @@
+title = "Goose Coins"
+
+[[source]]
+platform = "codeforces"
+id = "103371E"
+url = "https://codeforces.com/gym/103371/problem/E"
+
+[solutions.std]
+main = true

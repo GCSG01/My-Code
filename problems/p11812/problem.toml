@@ -1,0 +1,10 @@
+title = "[PA 2015] 精确打击 / Kontrmanifestacja"
+
+[[source]]
+platform = "luogu"
+id = "P11812"
+url = "https://www.luogu.com.cn/problem/P11812"
+difficulty = "8"
+
+[solutions.std]
+main = true

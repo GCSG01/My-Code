@@ -1,0 +1,10 @@
+title = "售货员的难题"
+
+[[source]]
+platform = "luogu"
+id = "P1171"
+url = "https://www.luogu.com.cn/problem/P1171"
+difficulty = "4"
+
+[solutions.std]
+main = true

@@ -1,0 +1,10 @@
+title = "[ZJOI2010] 数字计数"
+
+[[source]]
+platform = "luogu"
+id = "P2602"
+url = "https://www.luogu.com.cn/problem/P2602"
+difficulty = "4"
+
+[solutions.std]
+main = true

@@ -1,0 +1,10 @@
+title = "[HAOI2008] 糖果传递"
+
+[[source]]
+platform = "luogu"
+id = "P2512"
+url = "https://www.luogu.com.cn/problem/P2512"
+difficulty = "5"
+
+[solutions.std]
+main = true

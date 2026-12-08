@@ -1,0 +1,10 @@
+title = "D. |A + A|"
+
+[[source]]
+platform = "atcoder"
+id = "arc200_d"
+url = "https://atcoder.jp/contests/arc200/tasks/arc200_d"
+difficulty = "2474"
+
+[solutions.std]
+main = true

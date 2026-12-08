@@ -1,0 +1,10 @@
+title = "[SCP-S 2026] 函数 / func"
+
+[[source]]
+platform = "luogu"
+id = "P17723"
+url = "https://www.luogu.com.cn/problem/P17723"
+difficulty = "5"
+
+[solutions.std]
+main = true

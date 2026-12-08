@@ -1,0 +1,10 @@
+title = "[ICPC 2024 Nanjing R] 拓扑"
+
+[[source]]
+platform = "luogu"
+id = "P14016"
+url = "https://www.luogu.com.cn/problem/P14016"
+difficulty = "7"
+
+[solutions.std]
+main = true

@@ -8,3 +8,10 @@ A
 *.in
 A.in
 a.in
+# xcpc 工作区（由 My-Code/ 工作区合并而来）
+build/
+.xcpc/
+!problems/**/samples/*.in
+!problems/**/samples/*.ans
+!practice/**/samples/*.in
+!practice/**/samples/*.ans

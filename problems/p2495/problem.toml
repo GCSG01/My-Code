@@ -1,0 +1,10 @@
+title = "【模板】虚树 / [SDOI2011] 消耗战"
+
+[[source]]
+platform = "luogu"
+id = "P2495"
+url = "https://www.luogu.com.cn/problem/P2495"
+difficulty = "7"
+
+[solutions.std]
+main = true

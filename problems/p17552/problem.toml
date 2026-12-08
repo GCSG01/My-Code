@@ -1,0 +1,10 @@
+title = "[JAG 2026 Summer Camp #2] Empty Intersection"
+
+[[source]]
+platform = "luogu"
+id = "P17552"
+url = "https://www.luogu.com.cn/problem/P17552"
+difficulty = "8"
+
+[solutions.std]
+main = true

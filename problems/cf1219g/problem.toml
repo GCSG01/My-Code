@@ -1,0 +1,11 @@
+title = "Harvester"
+tags = ["implementation"]
+
+[[source]]
+platform = "codeforces"
+id = "1219G"
+url = "https://codeforces.com/contest/1219/problem/G"
+difficulty = "2000"
+
+[solutions.std]
+main = true

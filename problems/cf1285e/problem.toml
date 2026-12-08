@@ -1,0 +1,11 @@
+title = "Delete a Segment"
+tags = ["brute force", "constructive algorithms", "data structures", "dp", "graphs", "sortings", "trees", "two pointers"]
+
+[[source]]
+platform = "codeforces"
+id = "1285E"
+url = "https://codeforces.com/contest/1285/problem/E"
+difficulty = "2300"
+
+[solutions.std]
+main = true

@@ -1,0 +1,10 @@
+title = "Beautiful Pair"
+
+[[source]]
+platform = "luogu"
+id = "P4755"
+url = "https://www.luogu.com.cn/problem/P4755"
+difficulty = "6"
+
+[solutions.std]
+main = true

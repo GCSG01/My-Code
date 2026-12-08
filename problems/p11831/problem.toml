@@ -1,0 +1,10 @@
+title = "[省选联考 2025] 追忆"
+
+[[source]]
+platform = "luogu"
+id = "P11831"
+url = "https://www.luogu.com.cn/problem/P11831"
+difficulty = "7"
+
+[solutions.std]
+main = true

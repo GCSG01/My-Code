@@ -1,0 +1,11 @@
+title = "Bits And Pieces"
+tags = ["bitmasks", "dfs and similar", "dp", "greedy"]
+
+[[source]]
+platform = "codeforces"
+id = "1208F"
+url = "https://codeforces.com/contest/1208/problem/F"
+difficulty = "2600"
+
+[solutions.std]
+main = true

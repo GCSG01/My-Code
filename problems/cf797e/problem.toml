@@ -1,0 +1,11 @@
+title = "Array Queries"
+tags = ["brute force", "data structures", "dp"]
+
+[[source]]
+platform = "codeforces"
+id = "797E"
+url = "https://codeforces.com/contest/797/problem/E"
+difficulty = "2000"
+
+[solutions.std]
+main = true

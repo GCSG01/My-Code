@@ -1,0 +1,10 @@
+title = "[SDOI2010] 外星千足虫"
+
+[[source]]
+platform = "luogu"
+id = "P2447"
+url = "https://www.luogu.com.cn/problem/P2447"
+difficulty = "5"
+
+[solutions.std]
+main = true

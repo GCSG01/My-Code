@@ -1,0 +1,9 @@
+title = "H. Distinct Integers"
+
+[[source]]
+platform = "atcoder"
+id = "jsc2019_final_h"
+url = "https://atcoder.jp/contests/jsc2019-final/tasks/jsc2019_final_h"
+
+[solutions.std]
+main = true

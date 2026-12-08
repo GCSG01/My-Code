@@ -1,0 +1,10 @@
+title = "[ICPC 2021 Yokohama R] Genealogy of Puppets"
+
+[[source]]
+platform = "luogu"
+id = "P14859"
+url = "https://www.luogu.com.cn/problem/P14859"
+difficulty = "5"
+
+[solutions.std]
+main = true

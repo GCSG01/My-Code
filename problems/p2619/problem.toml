@@ -1,0 +1,10 @@
+title = "[国家集训队] Tree I"
+
+[[source]]
+platform = "luogu"
+id = "P2619"
+url = "https://www.luogu.com.cn/problem/P2619"
+difficulty = "6"
+
+[solutions.std]
+main = true

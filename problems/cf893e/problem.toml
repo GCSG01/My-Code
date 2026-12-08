@@ -1,0 +1,11 @@
+title = "Counting Arrays"
+tags = ["combinatorics", "dp", "math", "number theory"]
+
+[[source]]
+platform = "codeforces"
+id = "893E"
+url = "https://codeforces.com/contest/893/problem/E"
+difficulty = "2000"
+
+[solutions.std]
+main = true

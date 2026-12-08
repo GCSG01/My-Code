@@ -1,0 +1,10 @@
+title = "[NOIP 2016 提高组] 天天爱跑步"
+
+[[source]]
+platform = "luogu"
+id = "P1600"
+url = "https://www.luogu.com.cn/problem/P1600"
+difficulty = "7"
+
+[solutions.std]
+main = true

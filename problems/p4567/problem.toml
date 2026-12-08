@@ -1,0 +1,10 @@
+title = "[AHOI2006] 文本编辑器"
+
+[[source]]
+platform = "luogu"
+id = "P4567"
+url = "https://www.luogu.com.cn/problem/P4567"
+difficulty = "6"
+
+[solutions.std]
+main = true

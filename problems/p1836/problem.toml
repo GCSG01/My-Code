@@ -1,0 +1,10 @@
+title = "数页码"
+
+[[source]]
+platform = "luogu"
+id = "P1836"
+url = "https://www.luogu.com.cn/problem/P1836"
+difficulty = "4"
+
+[solutions.std]
+main = true

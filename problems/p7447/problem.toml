@@ -1,0 +1,10 @@
+title = "[Ynoi2007] rgxsxrs"
+
+[[source]]
+platform = "luogu"
+id = "P7447"
+url = "https://www.luogu.com.cn/problem/P7447"
+difficulty = "8"
+
+[solutions.std]
+main = true

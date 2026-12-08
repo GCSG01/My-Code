@@ -1,0 +1,10 @@
+title = "[ZJOI2008] 生日聚会"
+
+[[source]]
+platform = "luogu"
+id = "P2592"
+url = "https://www.luogu.com.cn/problem/P2592"
+difficulty = "4"
+
+[solutions.std]
+main = true

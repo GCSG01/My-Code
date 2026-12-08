@@ -1,0 +1,10 @@
+title = "花神的数论题"
+
+[[source]]
+platform = "luogu"
+id = "P4317"
+url = "https://www.luogu.com.cn/problem/P4317"
+difficulty = "5"
+
+[solutions.std]
+main = true

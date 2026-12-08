@@ -1,0 +1,10 @@
+title = "[qaswed12 OI R1] Xor in Mex"
+
+[[source]]
+platform = "luogu"
+id = "P17623"
+url = "https://www.luogu.com.cn/problem/P17623"
+difficulty = "6"
+
+[solutions.std]
+main = true

@@ -1,0 +1,10 @@
+title = "楼房重建"
+
+[[source]]
+platform = "luogu"
+id = "P4198"
+url = "https://www.luogu.com.cn/problem/P4198"
+difficulty = "6"
+
+[solutions.std]
+main = true

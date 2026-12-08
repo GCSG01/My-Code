@@ -1,0 +1,11 @@
+title = "Lanterns"
+tags = ["binary search", "data structures", "dp"]
+
+[[source]]
+platform = "codeforces"
+id = "1476F"
+url = "https://codeforces.com/contest/1476/problem/F"
+difficulty = "3000"
+
+[solutions.std]
+main = true

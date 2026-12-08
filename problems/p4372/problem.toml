@@ -1,0 +1,10 @@
+title = "[USACO18OPEN] Out of Sorts P"
+
+[[source]]
+platform = "luogu"
+id = "P4372"
+url = "https://www.luogu.com.cn/problem/P4372"
+difficulty = "7"
+
+[solutions.std]
+main = true

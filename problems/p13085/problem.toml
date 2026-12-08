@@ -1,0 +1,10 @@
+title = "[SCOI2009] windy 数（加强版）"
+
+[[source]]
+platform = "luogu"
+id = "P13085"
+url = "https://www.luogu.com.cn/problem/P13085"
+difficulty = "5"
+
+[solutions.std]
+main = true

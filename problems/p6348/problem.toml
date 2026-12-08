@@ -1,0 +1,10 @@
+title = "[PA 2011] Journeys"
+
+[[source]]
+platform = "luogu"
+id = "P6348"
+url = "https://www.luogu.com.cn/problem/P6348"
+difficulty = "6"
+
+[solutions.std]
+main = true

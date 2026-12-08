@@ -1,0 +1,10 @@
+title = "[COTS 2024] 分割 Segregacija"
+
+[[source]]
+platform = "luogu"
+id = "P10684"
+url = "https://www.luogu.com.cn/problem/P10684"
+difficulty = "8"
+
+[solutions.std]
+main = true

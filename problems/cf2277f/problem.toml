@@ -1,0 +1,10 @@
+title = "Token Re-Moving"
+tags = ["data structures", "dfs and similar", "dsu", "trees"]
+
+[[source]]
+platform = "codeforces"
+id = "2277F"
+url = "https://codeforces.com/contest/2277/problem/F"
+
+[solutions.std]
+main = true

@@ -1,0 +1,11 @@
+title = "Working out"
+tags = ["dp"]
+
+[[source]]
+platform = "codeforces"
+id = "429B"
+url = "https://codeforces.com/contest/429/problem/B"
+difficulty = "1600"
+
+[solutions.std]
+main = true

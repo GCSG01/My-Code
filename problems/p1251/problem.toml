@@ -1,0 +1,10 @@
+title = "餐巾计划问题"
+
+[[source]]
+platform = "luogu"
+id = "P1251"
+url = "https://www.luogu.com.cn/problem/P1251"
+difficulty = "7"
+
+[solutions.std]
+main = true

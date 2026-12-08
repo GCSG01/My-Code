@@ -1,0 +1,10 @@
+title = "[USACO24FEB] Milk Exchange B"
+
+[[source]]
+platform = "luogu"
+id = "P10188"
+url = "https://www.luogu.com.cn/problem/P10188"
+difficulty = "4"
+
+[solutions.std]
+main = true

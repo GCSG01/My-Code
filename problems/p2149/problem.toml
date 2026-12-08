@@ -1,0 +1,10 @@
+title = "[SDOI2009] Elaxia的路线"
+
+[[source]]
+platform = "luogu"
+id = "P2149"
+url = "https://www.luogu.com.cn/problem/P2149"
+difficulty = "6"
+
+[solutions.std]
+main = true

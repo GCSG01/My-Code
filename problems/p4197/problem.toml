@@ -1,0 +1,10 @@
+title = "[ONTAK2010] Peaks"
+
+[[source]]
+platform = "luogu"
+id = "P4197"
+url = "https://www.luogu.com.cn/problem/P4197"
+difficulty = "6"
+
+[solutions.std]
+main = true

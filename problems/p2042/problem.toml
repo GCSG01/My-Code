@@ -1,0 +1,10 @@
+title = "[NOI2005] 维护数列"
+
+[[source]]
+platform = "luogu"
+id = "P2042"
+url = "https://www.luogu.com.cn/problem/P2042"
+difficulty = "7"
+
+[solutions.std]
+main = true

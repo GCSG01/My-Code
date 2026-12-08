@@ -1,0 +1,10 @@
+title = "F. AND/OR"
+
+[[source]]
+platform = "atcoder"
+id = "arc224_f"
+url = "https://atcoder.jp/contests/arc224/tasks/arc224_f"
+difficulty = "2407"
+
+[solutions.std]
+main = true

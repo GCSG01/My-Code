@@ -1,0 +1,10 @@
+title = "[SDOI2017] 数字表格"
+
+[[source]]
+platform = "luogu"
+id = "P3704"
+url = "https://www.luogu.com.cn/problem/P3704"
+difficulty = "6"
+
+[solutions.std]
+main = true

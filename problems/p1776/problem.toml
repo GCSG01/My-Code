@@ -1,0 +1,10 @@
+title = "宝物筛选"
+
+[[source]]
+platform = "luogu"
+id = "P1776"
+url = "https://www.luogu.com.cn/problem/P1776"
+difficulty = "4"
+
+[solutions.std]
+main = true

@@ -1,0 +1,10 @@
+title = "查找 Search"
+
+[[source]]
+platform = "luogu"
+id = "P6617"
+url = "https://www.luogu.com.cn/problem/P6617"
+difficulty = "7"
+
+[solutions.std]
+main = true

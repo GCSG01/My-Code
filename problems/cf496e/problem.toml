@@ -1,0 +1,11 @@
+title = "Distributing Parts "
+tags = ["greedy", "sortings"]
+
+[[source]]
+platform = "codeforces"
+id = "496E"
+url = "https://codeforces.com/contest/496/problem/E"
+difficulty = "2100"
+
+[solutions.std]
+main = true

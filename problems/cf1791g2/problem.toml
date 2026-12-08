@@ -1,0 +1,11 @@
+title = "Teleporters (Hard Version)"
+tags = ["binary search", "greedy", "sortings"]
+
+[[source]]
+platform = "codeforces"
+id = "1791G2"
+url = "https://codeforces.com/contest/1791/problem/G2"
+difficulty = "1900"
+
+[solutions.std]
+main = true

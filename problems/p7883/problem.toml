@@ -1,0 +1,10 @@
+title = "平面最近点对（加强加强版）"
+
+[[source]]
+platform = "luogu"
+id = "P7883"
+url = "https://www.luogu.com.cn/problem/P7883"
+difficulty = "6"
+
+[solutions.std]
+main = true

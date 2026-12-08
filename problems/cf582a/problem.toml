@@ -1,0 +1,11 @@
+title = "GCD Table"
+tags = ["constructive algorithms", "greedy", "number theory"]
+
+[[source]]
+platform = "codeforces"
+id = "582A"
+url = "https://codeforces.com/contest/582/problem/A"
+difficulty = "1700"
+
+[solutions.std]
+main = true

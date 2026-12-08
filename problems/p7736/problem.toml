@@ -1,0 +1,10 @@
+title = "[NOI2021] 路径交点"
+
+[[source]]
+platform = "luogu"
+id = "P7736"
+url = "https://www.luogu.com.cn/problem/P7736"
+difficulty = "7"
+
+[solutions.std]
+main = true

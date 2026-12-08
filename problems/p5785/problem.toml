@@ -1,0 +1,10 @@
+title = "[SDOI2012] 任务安排"
+
+[[source]]
+platform = "luogu"
+id = "P5785"
+url = "https://www.luogu.com.cn/problem/P5785"
+difficulty = "6"
+
+[solutions.std]
+main = true

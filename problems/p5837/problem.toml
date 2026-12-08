@@ -1,0 +1,10 @@
+title = "[USACO19DEC] Milk Pumping G"
+
+[[source]]
+platform = "luogu"
+id = "P5837"
+url = "https://www.luogu.com.cn/problem/P5837"
+difficulty = "4"
+
+[solutions.std]
+main = true

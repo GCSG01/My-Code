@@ -1,0 +1,10 @@
+title = "[TJOI2008] 彩灯"
+
+[[source]]
+platform = "luogu"
+id = "P3857"
+url = "https://www.luogu.com.cn/problem/P3857"
+difficulty = "5"
+
+[solutions.std]
+main = true

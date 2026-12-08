@@ -1,0 +1,10 @@
+title = "Matrix Power Series"
+
+[[source]]
+platform = "luogu"
+id = "P10502"
+url = "https://www.luogu.com.cn/problem/P10502"
+difficulty = "5"
+
+[solutions.std]
+main = true

@@ -1,0 +1,10 @@
+title = "[ZJOI2007] 捉迷藏"
+
+[[source]]
+platform = "luogu"
+id = "P2056"
+url = "https://www.luogu.com.cn/problem/P2056"
+difficulty = "7"
+
+[solutions.std]
+main = true

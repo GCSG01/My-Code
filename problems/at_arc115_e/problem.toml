@@ -1,0 +1,10 @@
+title = "E. LEQ and NEQ"
+
+[[source]]
+platform = "atcoder"
+id = "arc115_e"
+url = "https://atcoder.jp/contests/arc115/tasks/arc115_e"
+difficulty = "2363"
+
+[solutions.std]
+main = true

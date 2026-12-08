@@ -1,0 +1,10 @@
+title = "【模板】莫队 / 小 B 的询问"
+
+[[source]]
+platform = "luogu"
+id = "P2709"
+url = "https://www.luogu.com.cn/problem/P2709"
+difficulty = "5"
+
+[solutions.std]
+main = true

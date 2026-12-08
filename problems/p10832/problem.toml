@@ -1,0 +1,10 @@
+title = "[COTS 2023] 传 Mapa"
+
+[[source]]
+platform = "luogu"
+id = "P10832"
+url = "https://www.luogu.com.cn/problem/P10832"
+difficulty = "7"
+
+[solutions.std]
+main = true

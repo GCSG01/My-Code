@@ -1,0 +1,10 @@
+title = "D. Match, Mod, Minimize"
+
+[[source]]
+platform = "atcoder"
+id = "arc201_d"
+url = "https://atcoder.jp/contests/arc201/tasks/arc201_d"
+difficulty = "2389"
+
+[solutions.std]
+main = true

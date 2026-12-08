@@ -1,0 +1,10 @@
+title = "[AHOI2009] 维护序列"
+
+[[source]]
+platform = "luogu"
+id = "P2023"
+url = "https://www.luogu.com.cn/problem/P2023"
+difficulty = "4"
+
+[solutions.std]
+main = true

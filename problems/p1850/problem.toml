@@ -1,0 +1,10 @@
+title = "[NOIP 2016 提高组] 换教室"
+
+[[source]]
+platform = "luogu"
+id = "P1850"
+url = "https://www.luogu.com.cn/problem/P1850"
+difficulty = "5"
+
+[solutions.std]
+main = true

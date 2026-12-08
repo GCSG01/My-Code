@@ -1,0 +1,10 @@
+title = "[APIO2012] 派遣"
+
+[[source]]
+platform = "luogu"
+id = "P1552"
+url = "https://www.luogu.com.cn/problem/P1552"
+difficulty = "6"
+
+[solutions.std]
+main = true

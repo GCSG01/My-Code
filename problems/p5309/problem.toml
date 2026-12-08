@@ -1,0 +1,10 @@
+title = "[Ynoi2011] 初始化"
+
+[[source]]
+platform = "luogu"
+id = "P5309"
+url = "https://www.luogu.com.cn/problem/P5309"
+difficulty = "7"
+
+[solutions.std]
+main = true

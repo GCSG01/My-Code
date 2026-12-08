@@ -1,0 +1,10 @@
+title = "约数和"
+
+[[source]]
+platform = "luogu"
+id = "P2424"
+url = "https://www.luogu.com.cn/problem/P2424"
+difficulty = "4"
+
+[solutions.std]
+main = true

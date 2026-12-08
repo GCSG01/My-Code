@@ -1,0 +1,10 @@
+title = "【模板】带修莫队 / [国家集训队] 数颜色 / 维护队列"
+
+[[source]]
+platform = "luogu"
+id = "P1903"
+url = "https://www.luogu.com.cn/problem/P1903"
+difficulty = "6"
+
+[solutions.std]
+main = true

@@ -1,0 +1,10 @@
+title = "[USACO05FEB] Jersey Politics G"
+
+[[source]]
+platform = "luogu"
+id = "P1675"
+url = "https://www.luogu.com.cn/problem/P1675"
+difficulty = "5"
+
+[solutions.std]
+main = true

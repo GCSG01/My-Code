@@ -1,0 +1,11 @@
+title = "Kazaee"
+tags = ["data structures", "hashing", "probabilities"]
+
+[[source]]
+platform = "codeforces"
+id = "1746F"
+url = "https://codeforces.com/contest/1746/problem/F"
+difficulty = "2800"
+
+[solutions.std]
+main = true

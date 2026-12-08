@@ -1,0 +1,10 @@
+title = "[国家集训队] 单选错位"
+
+[[source]]
+platform = "luogu"
+id = "P1297"
+url = "https://www.luogu.com.cn/problem/P1297"
+difficulty = "4"
+
+[solutions.std]
+main = true

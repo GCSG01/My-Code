@@ -1,0 +1,10 @@
+title = "树上游戏"
+
+[[source]]
+platform = "luogu"
+id = "P2664"
+url = "https://www.luogu.com.cn/problem/P2664"
+difficulty = "7"
+
+[solutions.std]
+main = true

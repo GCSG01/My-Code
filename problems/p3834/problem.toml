@@ -1,0 +1,10 @@
+title = "【模板】可持久化线段树 2（静态区间第 k 小）"
+
+[[source]]
+platform = "luogu"
+id = "P3834"
+url = "https://www.luogu.com.cn/problem/P3834"
+difficulty = "6"
+
+[solutions.std]
+main = true

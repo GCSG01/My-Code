@@ -1,0 +1,10 @@
+title = "[省选联考 2026] 排列游戏"
+
+[[source]]
+platform = "luogu"
+id = "P15652"
+url = "https://www.luogu.com.cn/problem/P15652"
+difficulty = "5"
+
+[solutions.std]
+main = true

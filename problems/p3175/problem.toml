@@ -1,0 +1,10 @@
+title = "[HAOI2015] 按位或"
+
+[[source]]
+platform = "luogu"
+id = "P3175"
+url = "https://www.luogu.com.cn/problem/P3175"
+difficulty = "7"
+
+[solutions.std]
+main = true

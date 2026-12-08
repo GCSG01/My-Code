@@ -1,0 +1,10 @@
+title = "运输问题"
+
+[[source]]
+platform = "luogu"
+id = "P4015"
+url = "https://www.luogu.com.cn/problem/P4015"
+difficulty = "6"
+
+[solutions.std]
+main = true

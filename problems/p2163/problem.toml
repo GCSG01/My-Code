@@ -1,0 +1,10 @@
+title = "[SHOI2007] 园丁的烦恼"
+
+[[source]]
+platform = "luogu"
+id = "P2163"
+url = "https://www.luogu.com.cn/problem/P2163"
+difficulty = "4"
+
+[solutions.std]
+main = true

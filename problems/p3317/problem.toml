@@ -1,0 +1,10 @@
+title = "[SDOI2014] 重建"
+
+[[source]]
+platform = "luogu"
+id = "P3317"
+url = "https://www.luogu.com.cn/problem/P3317"
+difficulty = "7"
+
+[solutions.std]
+main = true

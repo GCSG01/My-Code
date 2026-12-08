@@ -1,0 +1,11 @@
+title = "The Meeting Place Cannot Be Changed"
+tags = ["dfs and similar", "graphs"]
+
+[[source]]
+platform = "codeforces"
+id = "982F"
+url = "https://codeforces.com/contest/982/problem/F"
+difficulty = "2700"
+
+[solutions.std]
+main = true

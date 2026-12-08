@@ -1,0 +1,10 @@
+title = "[USACO09OPEN] Cow Digit Game S"
+
+[[source]]
+platform = "luogu"
+id = "P2953"
+url = "https://www.luogu.com.cn/problem/P2953"
+difficulty = "4"
+
+[solutions.std]
+main = true

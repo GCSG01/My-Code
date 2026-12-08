@@ -1,0 +1,10 @@
+title = "[POI 2006] MAG-Warehouse"
+
+[[source]]
+platform = "luogu"
+id = "P3439"
+url = "https://www.luogu.com.cn/problem/P3439"
+difficulty = "5"
+
+[solutions.std]
+main = true

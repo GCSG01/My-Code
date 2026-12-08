@@ -1,0 +1,10 @@
+title = "B. Greedy Division"
+
+[[source]]
+platform = "atcoder"
+id = "agc054_b"
+url = "https://atcoder.jp/contests/agc054/tasks/agc054_b"
+difficulty = "1710"
+
+[solutions.std]
+main = true

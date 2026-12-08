@@ -1,0 +1,10 @@
+title = "小魔女帕琪"
+
+[[source]]
+platform = "luogu"
+id = "P3802"
+url = "https://www.luogu.com.cn/problem/P3802"
+difficulty = "4"
+
+[solutions.std]
+main = true

@@ -1,0 +1,10 @@
+title = "A. Bitwise OR Game"
+
+[[source]]
+platform = "atcoder"
+id = "arc208_a"
+url = "https://atcoder.jp/contests/arc208/tasks/arc208_a"
+difficulty = "1394"
+
+[solutions.std]
+main = true

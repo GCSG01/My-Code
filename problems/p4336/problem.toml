@@ -1,0 +1,10 @@
+title = "[SHOI2016] 黑暗前的幻想乡"
+
+[[source]]
+platform = "luogu"
+id = "P4336"
+url = "https://www.luogu.com.cn/problem/P4336"
+difficulty = "7"
+
+[solutions.std]
+main = true

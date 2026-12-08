@@ -1,0 +1,10 @@
+title = "完全平方数"
+
+[[source]]
+platform = "luogu"
+id = "P4318"
+url = "https://www.luogu.com.cn/problem/P4318"
+difficulty = "7"
+
+[solutions.std]
+main = true

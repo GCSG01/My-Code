@@ -1,0 +1,10 @@
+title = "[CSP-S 2023] 种树"
+
+[[source]]
+platform = "luogu"
+id = "P9755"
+url = "https://www.luogu.com.cn/problem/P9755"
+difficulty = "6"
+
+[solutions.std]
+main = true

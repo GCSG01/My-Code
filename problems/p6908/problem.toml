@@ -1,0 +1,10 @@
+title = "[ICPC 2015 WF] Evolution in Parallel"
+
+[[source]]
+platform = "luogu"
+id = "P6908"
+url = "https://www.luogu.com.cn/problem/P6908"
+difficulty = "6"
+
+[solutions.std]
+main = true

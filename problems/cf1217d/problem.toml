@@ -1,0 +1,11 @@
+title = "Coloring Edges"
+tags = ["constructive algorithms", "dfs and similar", "graphs"]
+
+[[source]]
+platform = "codeforces"
+id = "1217D"
+url = "https://codeforces.com/contest/1217/problem/D"
+difficulty = "2100"
+
+[solutions.std]
+main = true

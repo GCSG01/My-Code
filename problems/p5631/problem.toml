@@ -1,0 +1,10 @@
+title = "最小mex生成树"
+
+[[source]]
+platform = "luogu"
+id = "P5631"
+url = "https://www.luogu.com.cn/problem/P5631"
+difficulty = "6"
+
+[solutions.std]
+main = true

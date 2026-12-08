@@ -1,0 +1,10 @@
+title = "[USACO13OPEN] Fuel Economy S"
+
+[[source]]
+platform = "luogu"
+id = "P2209"
+url = "https://www.luogu.com.cn/problem/P2209"
+difficulty = "5"
+
+[solutions.std]
+main = true

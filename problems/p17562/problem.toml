@@ -1,0 +1,10 @@
+title = "「FAOI-R15」n×n"
+
+[[source]]
+platform = "luogu"
+id = "P17562"
+url = "https://www.luogu.com.cn/problem/P17562"
+difficulty = "6"
+
+[solutions.std]
+main = true

@@ -1,0 +1,10 @@
+title = "[NOIP 2017 普及组] 跳房子"
+
+[[source]]
+platform = "luogu"
+id = "P3957"
+url = "https://www.luogu.com.cn/problem/P3957"
+difficulty = "5"
+
+[solutions.std]
+main = true

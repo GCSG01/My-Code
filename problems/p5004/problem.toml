@@ -1,0 +1,10 @@
+title = "专心OI - 跳房子"
+
+[[source]]
+platform = "luogu"
+id = "P5004"
+url = "https://www.luogu.com.cn/problem/P5004"
+difficulty = "5"
+
+[solutions.std]
+main = true

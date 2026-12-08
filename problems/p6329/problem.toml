@@ -1,0 +1,10 @@
+title = "【模板】点分树 / 震波"
+
+[[source]]
+platform = "luogu"
+id = "P6329"
+url = "https://www.luogu.com.cn/problem/P6329"
+difficulty = "7"
+
+[solutions.std]
+main = true

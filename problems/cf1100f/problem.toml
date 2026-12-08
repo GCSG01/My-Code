@@ -1,0 +1,11 @@
+title = "Ivan and Burgers"
+tags = ["data structures", "divide and conquer", "greedy", "math"]
+
+[[source]]
+platform = "codeforces"
+id = "1100F"
+url = "https://codeforces.com/contest/1100/problem/F"
+difficulty = "2500"
+
+[solutions.std]
+main = true

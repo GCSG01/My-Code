@@ -1,0 +1,10 @@
+title = "[TJOI2017] 可乐（数据加强版）"
+
+[[source]]
+platform = "luogu"
+id = "P5789"
+url = "https://www.luogu.com.cn/problem/P5789"
+difficulty = "5"
+
+[solutions.std]
+main = true

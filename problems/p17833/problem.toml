@@ -1,0 +1,10 @@
+title = "[CSP-S 2026] 迁徙 / migrate（官方数据）"
+
+[[source]]
+platform = "luogu"
+id = "P17833"
+url = "https://www.luogu.com.cn/problem/P17833"
+difficulty = "7"
+
+[solutions.std]
+main = true

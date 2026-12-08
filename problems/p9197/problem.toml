@@ -1,0 +1,10 @@
+title = "[JOI Open 2016] 摩天大楼 / Skyscraper"
+
+[[source]]
+platform = "luogu"
+id = "P9197"
+url = "https://www.luogu.com.cn/problem/P9197"
+difficulty = "7"
+
+[solutions.std]
+main = true

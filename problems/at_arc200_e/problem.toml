@@ -1,0 +1,10 @@
+title = "E. popcount <= 2"
+
+[[source]]
+platform = "atcoder"
+id = "arc200_e"
+url = "https://atcoder.jp/contests/arc200/tasks/arc200_e"
+difficulty = "2852"
+
+[solutions.std]
+main = true

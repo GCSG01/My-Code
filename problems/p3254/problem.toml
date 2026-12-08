@@ -1,0 +1,10 @@
+title = "圆桌问题"
+
+[[source]]
+platform = "luogu"
+id = "P3254"
+url = "https://www.luogu.com.cn/problem/P3254"
+difficulty = "3"
+
+[solutions.std]
+main = true

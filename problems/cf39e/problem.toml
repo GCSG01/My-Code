@@ -1,0 +1,11 @@
+title = "What Has Dirichlet Got to Do with That?"
+tags = ["dp", "games"]
+
+[[source]]
+platform = "codeforces"
+id = "39E"
+url = "https://codeforces.com/contest/39/problem/E"
+difficulty = "2000"
+
+[solutions.std]
+main = true

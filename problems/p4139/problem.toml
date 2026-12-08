@@ -1,0 +1,10 @@
+title = "上帝与集合的正确用法"
+
+[[source]]
+platform = "luogu"
+id = "P4139"
+url = "https://www.luogu.com.cn/problem/P4139"
+difficulty = "6"
+
+[solutions.std]
+main = true

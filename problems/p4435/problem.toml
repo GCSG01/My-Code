@@ -1,0 +1,10 @@
+title = "[COCI 2017/2018 #2] ​​Garaža"
+
+[[source]]
+platform = "luogu"
+id = "P4435"
+url = "https://www.luogu.com.cn/problem/P4435"
+difficulty = "7"
+
+[solutions.std]
+main = true

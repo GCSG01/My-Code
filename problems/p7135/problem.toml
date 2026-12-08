@@ -1,0 +1,10 @@
+title = "小 B 的面包"
+
+[[source]]
+platform = "luogu"
+id = "P7135"
+url = "https://www.luogu.com.cn/problem/P7135"
+difficulty = "5"
+
+[solutions.std]
+main = true

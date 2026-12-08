@@ -1,0 +1,10 @@
+title = "[ZJOI2006] 书架"
+
+[[source]]
+platform = "luogu"
+id = "P2596"
+url = "https://www.luogu.com.cn/problem/P2596"
+difficulty = "6"
+
+[solutions.std]
+main = true

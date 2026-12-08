@@ -1,0 +1,10 @@
+title = "[USACO24FEB] Bessla Motors G"
+
+[[source]]
+platform = "luogu"
+id = "P10193"
+url = "https://www.luogu.com.cn/problem/P10193"
+difficulty = "5"
+
+[solutions.std]
+main = true

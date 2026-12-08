@@ -1,0 +1,10 @@
+title = "点灯游戏"
+
+[[source]]
+platform = "luogu"
+id = "P14748"
+url = "https://www.luogu.com.cn/problem/P14748"
+difficulty = "7"
+
+[solutions.std]
+main = true

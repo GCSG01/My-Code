@@ -1,0 +1,9 @@
+title = "Template for Search"
+
+[[source]]
+platform = "codeforces"
+id = "102441A"
+url = "https://codeforces.com/gym/102441/problem/A"
+
+[solutions.std]
+main = true

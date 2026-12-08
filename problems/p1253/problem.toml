@@ -1,0 +1,10 @@
+title = "扶苏的问题"
+
+[[source]]
+platform = "luogu"
+id = "P1253"
+url = "https://www.luogu.com.cn/problem/P1253"
+difficulty = "4"
+
+[solutions.std]
+main = true

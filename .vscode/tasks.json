@@ -1,0 +1,112 @@
+{
+  "tasks": [
+    {
+      "args": [
+        "run",
+        "--compiler",
+        "/usr/bin/g++"
+      ],
+      "command": "/usr/bin/xcpc",
+      "group": {
+        "isDefault": true,
+        "kind": "build"
+      },
+      "label": "XCPC: Run samples",
+      "options": {
+        "cwd": "${fileDirname}"
+      },
+      "presentation": {
+        "clear": true,
+        "focus": false,
+        "reveal": "always"
+      },
+      "problemMatcher": {
+        "base": "$gcc",
+        "fileLocation": [
+          "autoDetect",
+          "${fileDirname}"
+        ]
+      },
+      "type": "process"
+    },
+    {
+      "args": [
+        "run",
+        "--sanitize",
+        "--compiler",
+        "/usr/bin/g++"
+      ],
+      "command": "/usr/bin/xcpc",
+      "label": "XCPC: Check bounds & undefined behavior",
+      "options": {
+        "cwd": "${fileDirname}"
+      },
+      "presentation": {
+        "clear": true,
+        "focus": false,
+        "reveal": "always"
+      },
+      "problemMatcher": {
+        "base": "$gcc",
+        "fileLocation": [
+          "autoDetect",
+          "${fileDirname}"
+        ]
+      },
+      "type": "process"
+    },
+    {
+      "args": [
+        "run",
+        "--bundle",
+        "--copy",
+        "--compiler",
+        "/usr/bin/g++"
+      ],
+      "command": "/usr/bin/xcpc",
+      "label": "XCPC: Copy expanded code",
+      "options": {
+        "cwd": "${fileDirname}"
+      },
+      "presentation": {
+        "clear": true,
+        "focus": false,
+        "reveal": "always"
+      },
+      "problemMatcher": {
+        "base": "$gcc",
+        "fileLocation": [
+          "autoDetect",
+          "${fileDirname}"
+        ]
+      },
+      "type": "process"
+    },
+    {
+      "args": [
+        "-g",
+        "-O0",
+        "-std=c++20",
+        "-Wall",
+        "-Wextra",
+        "-DLOCAL",
+        "-I",
+        "/home/kre/学习资料/My-Code/snippets",
+        "${file}",
+        "-o",
+        "/home/kre/.cache/xcpc/debug/${fileBasenameNoExtension}"
+      ],
+      "command": "/usr/bin/g++",
+      "group": "build",
+      "label": "XCPC: Build C++",
+      "options": {
+        "cwd": "${fileDirname}"
+      },
+      "problemMatcher": [
+        "$gcc"
+      ],
+      "type": "process"
+    }
+  ],
+  "version": "2.0.0"
+}

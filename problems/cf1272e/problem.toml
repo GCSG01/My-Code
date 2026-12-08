@@ -1,0 +1,11 @@
+title = "Nearest Opposite Parity"
+tags = ["dfs and similar", "graphs", "shortest paths"]
+
+[[source]]
+platform = "codeforces"
+id = "1272E"
+url = "https://codeforces.com/contest/1272/problem/E"
+difficulty = "1900"
+
+[solutions.std]
+main = true

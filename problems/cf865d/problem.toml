@@ -1,0 +1,11 @@
+title = "Buy Low Sell High"
+tags = ["constructive algorithms", "data structures", "greedy"]
+
+[[source]]
+platform = "codeforces"
+id = "865D"
+url = "https://codeforces.com/contest/865/problem/D"
+difficulty = "2400"
+
+[solutions.std]
+main = true

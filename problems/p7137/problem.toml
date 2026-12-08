@@ -1,0 +1,10 @@
+title = "[THUPC 2021 初赛] 切切糕"
+
+[[source]]
+platform = "luogu"
+id = "P7137"
+url = "https://www.luogu.com.cn/problem/P7137"
+difficulty = "5"
+
+[solutions.std]
+main = true

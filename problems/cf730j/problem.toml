@@ -1,0 +1,11 @@
+title = "Bottles"
+tags = ["dp"]
+
+[[source]]
+platform = "codeforces"
+id = "730J"
+url = "https://codeforces.com/contest/730/problem/J"
+difficulty = "1900"
+
+[solutions.std]
+main = true

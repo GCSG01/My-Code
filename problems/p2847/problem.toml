@@ -1,0 +1,10 @@
+title = "[USACO16DEC] Moocast G"
+
+[[source]]
+platform = "luogu"
+id = "P2847"
+url = "https://www.luogu.com.cn/problem/P2847"
+difficulty = "3"
+
+[solutions.std]
+main = true

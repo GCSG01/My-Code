@@ -1,0 +1,11 @@
+title = "Game with Stones"
+tags = ["binary search", "data structures", "games", "greedy"]
+
+[[source]]
+platform = "codeforces"
+id = "1584E"
+url = "https://codeforces.com/contest/1584/problem/E"
+difficulty = "2300"
+
+[solutions.std]
+main = true

@@ -1,0 +1,10 @@
+title = "[NOI2003] 文本编辑器"
+
+[[source]]
+platform = "luogu"
+id = "P4008"
+url = "https://www.luogu.com.cn/problem/P4008"
+difficulty = "6"
+
+[solutions.std]
+main = true

@@ -1,0 +1,10 @@
+title = "[USACO26JAN1] Sliding Window Summation S"
+
+[[source]]
+platform = "luogu"
+id = "P14979"
+url = "https://www.luogu.com.cn/problem/P14979"
+difficulty = "4"
+
+[solutions.std]
+main = true

@@ -1,0 +1,10 @@
+title = "「C.E.L.U-02」苦涩"
+
+[[source]]
+platform = "luogu"
+id = "P7476"
+url = "https://www.luogu.com.cn/problem/P7476"
+difficulty = "7"
+
+[solutions.std]
+main = true

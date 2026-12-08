@@ -1,0 +1,10 @@
+title = "「RiOI-8」佐伯 ミリア"
+
+[[source]]
+platform = "luogu"
+id = "P17602"
+url = "https://www.luogu.com.cn/problem/P17602"
+difficulty = "5"
+
+[solutions.std]
+main = true

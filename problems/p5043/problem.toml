@@ -1,0 +1,10 @@
+title = "【模板】树同构 / [BJOI2015] 树的同构"
+
+[[source]]
+platform = "luogu"
+id = "P5043"
+url = "https://www.luogu.com.cn/problem/P5043"
+difficulty = "6"
+
+[solutions.std]
+main = true

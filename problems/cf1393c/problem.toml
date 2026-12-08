@@ -1,0 +1,11 @@
+title = "Pinkie Pie Eats Patty-cakes"
+tags = ["constructive algorithms", "greedy", "math", "sortings"]
+
+[[source]]
+platform = "codeforces"
+id = "1393C"
+url = "https://codeforces.com/contest/1393/problem/C"
+difficulty = "1700"
+
+[solutions.std]
+main = true

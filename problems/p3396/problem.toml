@@ -1,0 +1,10 @@
+title = "哈希冲突"
+
+[[source]]
+platform = "luogu"
+id = "P3396"
+url = "https://www.luogu.com.cn/problem/P3396"
+difficulty = "4"
+
+[solutions.std]
+main = true

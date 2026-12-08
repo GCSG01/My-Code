@@ -1,0 +1,10 @@
+title = "Calculating"
+
+[[source]]
+platform = "luogu"
+id = "P3935"
+url = "https://www.luogu.com.cn/problem/P3935"
+difficulty = "5"
+
+[solutions.std]
+main = true

@@ -1,0 +1,10 @@
+title = "[SCOI2008] 奖励关"
+
+[[source]]
+platform = "luogu"
+id = "P2473"
+url = "https://www.luogu.com.cn/problem/P2473"
+difficulty = "5"
+
+[solutions.std]
+main = true

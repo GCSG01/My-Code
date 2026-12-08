@@ -1,0 +1,11 @@
+title = "Carrots for Rabbits"
+tags = ["binary search", "data structures", "greedy", "math", "sortings"]
+
+[[source]]
+platform = "codeforces"
+id = "1428E"
+url = "https://codeforces.com/contest/1428/problem/E"
+difficulty = "2200"
+
+[solutions.std]
+main = true

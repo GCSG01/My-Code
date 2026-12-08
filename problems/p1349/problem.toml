@@ -1,0 +1,10 @@
+title = "广义斐波那契数列"
+
+[[source]]
+platform = "luogu"
+id = "P1349"
+url = "https://www.luogu.com.cn/problem/P1349"
+difficulty = "4"
+
+[solutions.std]
+main = true

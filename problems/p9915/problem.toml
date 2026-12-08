@@ -1,0 +1,10 @@
+title = "「RiOI-3」3-2"
+
+[[source]]
+platform = "luogu"
+id = "P9915"
+url = "https://www.luogu.com.cn/problem/P9915"
+difficulty = "4"
+
+[solutions.std]
+main = true

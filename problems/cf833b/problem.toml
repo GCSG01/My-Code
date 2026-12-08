@@ -1,0 +1,11 @@
+title = "The Bakery"
+tags = ["binary search", "data structures", "divide and conquer", "dp", "two pointers"]
+
+[[source]]
+platform = "codeforces"
+id = "833B"
+url = "https://codeforces.com/contest/833/problem/B"
+difficulty = "2200"
+
+[solutions.std]
+main = true

@@ -1,0 +1,10 @@
+title = "【模板】缩点 / 强连通分量"
+
+[[source]]
+platform = "luogu"
+id = "P3387"
+url = "https://www.luogu.com.cn/problem/P3387"
+difficulty = "4"
+
+[solutions.std]
+main = true

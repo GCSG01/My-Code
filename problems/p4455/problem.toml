@@ -1,0 +1,10 @@
+title = "[CQOI2018] 社交网络"
+
+[[source]]
+platform = "luogu"
+id = "P4455"
+url = "https://www.luogu.com.cn/problem/P4455"
+difficulty = "7"
+
+[solutions.std]
+main = true

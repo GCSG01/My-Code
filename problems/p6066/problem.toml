@@ -1,0 +1,10 @@
+title = "[USACO05JAN] Watchcow S"
+
+[[source]]
+platform = "luogu"
+id = "P6066"
+url = "https://www.luogu.com.cn/problem/P6066"
+difficulty = "4"
+
+[solutions.std]
+main = true

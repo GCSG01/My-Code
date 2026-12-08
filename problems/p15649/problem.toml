@@ -1,0 +1,10 @@
+title = "[省选联考 2026] 找寻者"
+
+[[source]]
+platform = "luogu"
+id = "P15649"
+url = "https://www.luogu.com.cn/problem/P15649"
+difficulty = "6"
+
+[solutions.std]
+main = true

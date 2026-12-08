@@ -1,0 +1,10 @@
+title = "已经没有什么好害怕的了"
+
+[[source]]
+platform = "luogu"
+id = "P4859"
+url = "https://www.luogu.com.cn/problem/P4859"
+difficulty = "6"
+
+[solutions.std]
+main = true

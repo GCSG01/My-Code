@@ -1,0 +1,10 @@
+title = "AC 自动机（简单版 II）"
+
+[[source]]
+platform = "luogu"
+id = "P3796"
+url = "https://www.luogu.com.cn/problem/P3796"
+difficulty = "6"
+
+[solutions.std]
+main = true

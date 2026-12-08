@@ -1,0 +1,10 @@
+title = "[JOISC 2014] 二人的星座 / Constellation 2"
+
+[[source]]
+platform = "luogu"
+id = "P14428"
+url = "https://www.luogu.com.cn/problem/P14428"
+difficulty = "7"
+
+[solutions.std]
+main = true

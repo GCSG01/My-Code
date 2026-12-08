@@ -1,0 +1,10 @@
+title = "[传智杯 #5 决赛] J-「蓬莱人形」"
+
+[[source]]
+platform = "luogu"
+id = "P9212"
+url = "https://www.luogu.com.cn/problem/P9212"
+difficulty = "7"
+
+[solutions.std]
+main = true

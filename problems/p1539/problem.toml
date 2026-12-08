@@ -1,0 +1,10 @@
+title = "[TJOI2011] 01矩阵"
+
+[[source]]
+platform = "luogu"
+id = "P1539"
+url = "https://www.luogu.com.cn/problem/P1539"
+difficulty = "5"
+
+[solutions.std]
+main = true

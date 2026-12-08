@@ -1,0 +1,10 @@
+title = "B. Binary Knapsack"
+
+[[source]]
+platform = "atcoder"
+id = "arc201_b"
+url = "https://atcoder.jp/contests/arc201/tasks/arc201_b"
+difficulty = "1808"
+
+[solutions.std]
+main = true

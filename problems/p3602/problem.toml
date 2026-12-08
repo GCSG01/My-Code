@@ -1,0 +1,10 @@
+title = "Koishi Loves Segments"
+
+[[source]]
+platform = "luogu"
+id = "P3602"
+url = "https://www.luogu.com.cn/problem/P3602"
+difficulty = "5"
+
+[solutions.std]
+main = true

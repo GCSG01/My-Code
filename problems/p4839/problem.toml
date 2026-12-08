@@ -1,0 +1,10 @@
+title = "P 哥的桶"
+
+[[source]]
+platform = "luogu"
+id = "P4839"
+url = "https://www.luogu.com.cn/problem/P4839"
+difficulty = "6"
+
+[solutions.std]
+main = true

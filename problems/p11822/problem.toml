@@ -1,0 +1,10 @@
+title = "[湖北省选模拟 2025] 团队分组 / divide"
+
+[[source]]
+platform = "luogu"
+id = "P11822"
+url = "https://www.luogu.com.cn/problem/P11822"
+difficulty = "7"
+
+[solutions.std]
+main = true

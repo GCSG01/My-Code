@@ -1,0 +1,10 @@
+title = "[NOIP2025] 清仓甩卖"
+
+[[source]]
+platform = "luogu"
+id = "P14636"
+url = "https://www.luogu.com.cn/problem/P14636"
+difficulty = "7"
+
+[solutions.std]
+main = true

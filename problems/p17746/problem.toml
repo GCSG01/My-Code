@@ -1,0 +1,10 @@
+title = "「RSOI-1C」序列 / sequence"
+
+[[source]]
+platform = "luogu"
+id = "P17746"
+url = "https://www.luogu.com.cn/problem/P17746"
+difficulty = "4"
+
+[solutions.std]
+main = true

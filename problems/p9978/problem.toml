@@ -1,0 +1,10 @@
+title = "[USACO23DEC] Cycle Correspondence S"
+
+[[source]]
+platform = "luogu"
+id = "P9978"
+url = "https://www.luogu.com.cn/problem/P9978"
+difficulty = "3"
+
+[solutions.std]
+main = true

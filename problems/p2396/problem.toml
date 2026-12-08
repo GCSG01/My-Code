@@ -1,0 +1,10 @@
+title = "yyy loves Maths VII"
+
+[[source]]
+platform = "luogu"
+id = "P2396"
+url = "https://www.luogu.com.cn/problem/P2396"
+difficulty = "5"
+
+[solutions.std]
+main = true

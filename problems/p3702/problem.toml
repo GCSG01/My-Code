@@ -1,0 +1,10 @@
+title = "[SDOI2017] 序列计数"
+
+[[source]]
+platform = "luogu"
+id = "P3702"
+url = "https://www.luogu.com.cn/problem/P3702"
+difficulty = "5"
+
+[solutions.std]
+main = true

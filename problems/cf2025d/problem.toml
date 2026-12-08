@@ -1,0 +1,11 @@
+title = "Attribute Checks"
+tags = ["brute force", "data structures", "dp", "implementation", "math", "two pointers"]
+
+[[source]]
+platform = "codeforces"
+id = "2025D"
+url = "https://codeforces.com/contest/2025/problem/D"
+difficulty = "1800"
+
+[solutions.std]
+main = true

@@ -1,0 +1,10 @@
+title = "C. Movie Theater"
+
+[[source]]
+platform = "atcoder"
+id = "arc200_c"
+url = "https://atcoder.jp/contests/arc200/tasks/arc200_c"
+difficulty = "2237"
+
+[solutions.std]
+main = true

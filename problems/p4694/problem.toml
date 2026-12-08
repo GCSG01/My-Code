@@ -1,0 +1,10 @@
+title = "[PA 2013] Raper"
+
+[[source]]
+platform = "luogu"
+id = "P4694"
+url = "https://www.luogu.com.cn/problem/P4694"
+difficulty = "7"
+
+[solutions.std]
+main = true

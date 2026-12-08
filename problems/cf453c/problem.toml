@@ -1,0 +1,11 @@
+title = "Little Pony and Summer Sun Celebration"
+tags = ["constructive algorithms", "dfs and similar", "graphs"]
+
+[[source]]
+platform = "codeforces"
+id = "453C"
+url = "https://codeforces.com/contest/453/problem/C"
+difficulty = "2200"
+
+[solutions.std]
+main = true

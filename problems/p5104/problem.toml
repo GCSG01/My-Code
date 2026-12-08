@@ -1,0 +1,10 @@
+title = "红包发红包"
+
+[[source]]
+platform = "luogu"
+id = "P5104"
+url = "https://www.luogu.com.cn/problem/P5104"
+difficulty = "4"
+
+[solutions.std]
+main = true

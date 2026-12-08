@@ -1,0 +1,10 @@
+title = "【MX-X12-T5】「ALFR Round 5」Another string problem"
+
+[[source]]
+platform = "luogu"
+id = "P12422"
+url = "https://www.luogu.com.cn/problem/P12422"
+difficulty = "5"
+
+[solutions.std]
+main = true

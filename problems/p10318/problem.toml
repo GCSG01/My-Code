@@ -1,0 +1,10 @@
+title = "[SHUPC 2024] 彭罗斯水槽"
+
+[[source]]
+platform = "luogu"
+id = "P10318"
+url = "https://www.luogu.com.cn/problem/P10318"
+difficulty = "5"
+
+[solutions.std]
+main = true

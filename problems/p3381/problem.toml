@@ -1,0 +1,10 @@
+title = "【模板】最小费用最大流"
+
+[[source]]
+platform = "luogu"
+id = "P3381"
+url = "https://www.luogu.com.cn/problem/P3381"
+difficulty = "6"
+
+[solutions.std]
+main = true

@@ -1,0 +1,10 @@
+title = "[CEOI 2021] Newspapers"
+
+[[source]]
+platform = "luogu"
+id = "P8173"
+url = "https://www.luogu.com.cn/problem/P8173"
+difficulty = "8"
+
+[solutions.std]
+main = true

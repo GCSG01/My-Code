@@ -1,0 +1,10 @@
+title = "[CQOI2014] 排序机械臂"
+
+[[source]]
+platform = "luogu"
+id = "P3165"
+url = "https://www.luogu.com.cn/problem/P3165"
+difficulty = "7"
+
+[solutions.std]
+main = true

@@ -1,0 +1,10 @@
+title = "图书馆书架上的书"
+
+[[source]]
+platform = "luogu"
+id = "P2125"
+url = "https://www.luogu.com.cn/problem/P2125"
+difficulty = "5"
+
+[solutions.std]
+main = true

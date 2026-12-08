@@ -1,0 +1,10 @@
+title = "[COCI 2010/2011 #6] STEP"
+
+[[source]]
+platform = "luogu"
+id = "P6492"
+url = "https://www.luogu.com.cn/problem/P6492"
+difficulty = "4"
+
+[solutions.std]
+main = true

@@ -1,0 +1,10 @@
+title = "Koishi Loves Number Theory"
+
+[[source]]
+platform = "luogu"
+id = "P3598"
+url = "https://www.luogu.com.cn/problem/P3598"
+difficulty = "6"
+
+[solutions.std]
+main = true

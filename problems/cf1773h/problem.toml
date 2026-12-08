@@ -1,0 +1,11 @@
+title = "Hot and Cold"
+tags = ["binary search", "interactive"]
+
+[[source]]
+platform = "codeforces"
+id = "1773H"
+url = "https://codeforces.com/contest/1773/problem/H"
+difficulty = "2600"
+
+[solutions.std]
+main = true

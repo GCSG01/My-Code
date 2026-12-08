@@ -1,0 +1,11 @@
+title = "Koa and the Beach (Easy Version)"
+tags = ["brute force", "dp", "greedy"]
+
+[[source]]
+platform = "codeforces"
+id = "1384B1"
+url = "https://codeforces.com/contest/1384/problem/B1"
+difficulty = "1900"
+
+[solutions.std]
+main = true

@@ -1,0 +1,10 @@
+title = "[WC2021] 括号路径"
+
+[[source]]
+platform = "luogu"
+id = "P7323"
+url = "https://www.luogu.com.cn/problem/P7323"
+difficulty = "7"
+
+[solutions.std]
+main = true

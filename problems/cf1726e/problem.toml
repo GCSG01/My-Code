@@ -1,0 +1,11 @@
+title = "Almost Perfect"
+tags = ["combinatorics", "fft", "math"]
+
+[[source]]
+platform = "codeforces"
+id = "1726E"
+url = "https://codeforces.com/contest/1726/problem/E"
+difficulty = "2400"
+
+[solutions.std]
+main = true

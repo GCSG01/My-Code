@@ -1,0 +1,10 @@
+title = "C. Not Argmax"
+
+[[source]]
+platform = "atcoder"
+id = "arc183_c"
+url = "https://atcoder.jp/contests/arc183/tasks/arc183_c"
+difficulty = "2018"
+
+[solutions.std]
+main = true

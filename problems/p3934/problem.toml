@@ -1,0 +1,10 @@
+title = "[Ynoi Easy Round 2016] 炸脖龙 I"
+
+[[source]]
+platform = "luogu"
+id = "P3934"
+url = "https://www.luogu.com.cn/problem/P3934"
+difficulty = "6"
+
+[solutions.std]
+main = true

@@ -1,0 +1,10 @@
+title = "[JSOI2015] 染色问题"
+
+[[source]]
+platform = "luogu"
+id = "P6076"
+url = "https://www.luogu.com.cn/problem/P6076"
+difficulty = "6"
+
+[solutions.std]
+main = true

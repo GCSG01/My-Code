@@ -1,0 +1,10 @@
+title = "[JLCPC 2026] 古明地恋世界第一"
+
+[[source]]
+platform = "luogu"
+id = "P16919"
+url = "https://www.luogu.com.cn/problem/P16919"
+difficulty = "4"
+
+[solutions.std]
+main = true

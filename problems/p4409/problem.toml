@@ -1,0 +1,10 @@
+title = "[ZJOI2006] 皇帝的烦恼"
+
+[[source]]
+platform = "luogu"
+id = "P4409"
+url = "https://www.luogu.com.cn/problem/P4409"
+difficulty = "5"
+
+[solutions.std]
+main = true

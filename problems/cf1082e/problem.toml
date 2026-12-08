@@ -1,0 +1,11 @@
+title = "Increasing Frequency"
+tags = ["binary search", "dp", "greedy"]
+
+[[source]]
+platform = "codeforces"
+id = "1082E"
+url = "https://codeforces.com/contest/1082/problem/E"
+difficulty = "2000"
+
+[solutions.std]
+main = true

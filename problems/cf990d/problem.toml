@@ -1,0 +1,11 @@
+title = "Graph And Its Complement"
+tags = ["constructive algorithms", "graphs", "implementation"]
+
+[[source]]
+platform = "codeforces"
+id = "990D"
+url = "https://codeforces.com/contest/990/problem/D"
+difficulty = "1700"
+
+[solutions.std]
+main = true

@@ -1,0 +1,10 @@
+title = "【模板】二维凸包 / [USACO5.1] 圈奶牛Fencing the Cows"
+
+[[source]]
+platform = "luogu"
+id = "P2742"
+url = "https://www.luogu.com.cn/problem/P2742"
+difficulty = "5"
+
+[solutions.std]
+main = true

@@ -1,0 +1,11 @@
+title = "Envy"
+tags = ["data structures", "dsu", "graphs"]
+
+[[source]]
+platform = "codeforces"
+id = "891C"
+url = "https://codeforces.com/contest/891/problem/C"
+difficulty = "2300"
+
+[solutions.std]
+main = true

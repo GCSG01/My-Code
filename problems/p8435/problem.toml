@@ -1,0 +1,10 @@
+title = "【模板】点双连通分量"
+
+[[source]]
+platform = "luogu"
+id = "P8435"
+url = "https://www.luogu.com.cn/problem/P8435"
+difficulty = "4"
+
+[solutions.std]
+main = true

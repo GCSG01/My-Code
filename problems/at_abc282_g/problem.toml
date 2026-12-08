@@ -1,0 +1,10 @@
+title = "G. Similar Permutation"
+
+[[source]]
+platform = "atcoder"
+id = "abc282_g"
+url = "https://atcoder.jp/contests/abc282/tasks/abc282_g"
+difficulty = "2412"
+
+[solutions.std]
+main = true

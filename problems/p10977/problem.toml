@@ -1,0 +1,10 @@
+title = "Cut the Sequence"
+
+[[source]]
+platform = "luogu"
+id = "P10977"
+url = "https://www.luogu.com.cn/problem/P10977"
+difficulty = "5"
+
+[solutions.std]
+main = true

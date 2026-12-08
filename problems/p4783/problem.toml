@@ -1,0 +1,10 @@
+title = "【模板】矩阵求逆"
+
+[[source]]
+platform = "luogu"
+id = "P4783"
+url = "https://www.luogu.com.cn/problem/P4783"
+difficulty = "5"
+
+[solutions.std]
+main = true

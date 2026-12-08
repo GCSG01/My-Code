@@ -1,0 +1,11 @@
+title = "Yet Another Minimization Problem"
+tags = ["divide and conquer", "dp"]
+
+[[source]]
+platform = "codeforces"
+id = "868F"
+url = "https://codeforces.com/contest/868/problem/F"
+difficulty = "2500"
+
+[solutions.std]
+main = true

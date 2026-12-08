@@ -1,0 +1,11 @@
+title = "The Sum of the k-th Powers"
+tags = ["math"]
+
+[[source]]
+platform = "codeforces"
+id = "622F"
+url = "https://codeforces.com/contest/622/problem/F"
+difficulty = "2600"
+
+[solutions.std]
+main = true

@@ -1,0 +1,10 @@
+title = "【MX-S12-T3】排列"
+
+[[source]]
+platform = "luogu"
+id = "P14568"
+url = "https://www.luogu.com.cn/problem/P14568"
+difficulty = "6"
+
+[solutions.std]
+main = true

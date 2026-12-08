@@ -1,0 +1,10 @@
+title = "[ICPC 2026 Wuhan I] Prime Game"
+
+[[source]]
+platform = "luogu"
+id = "P17496"
+url = "https://www.luogu.com.cn/problem/P17496"
+difficulty = "4"
+
+[solutions.std]
+main = true

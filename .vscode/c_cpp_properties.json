@@ -1,0 +1,18 @@
+{
+  "configurations": [
+    {
+      "compilerPath": "/usr/bin/g++",
+      "cppStandard": "c++20",
+      "defines": [
+        "LOCAL"
+      ],
+      "includePath": [
+        "${workspaceFolder}/**",
+        "/home/kre/学习资料/My-Code/snippets"
+      ],
+      "intelliSenseMode": "linux-gcc-x64",
+      "name": "XCPC"
+    }
+  ],
+  "version": 4
+}

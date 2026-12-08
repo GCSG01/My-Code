@@ -1,0 +1,10 @@
+title = "D. Avoid Coprime Game"
+
+[[source]]
+platform = "atcoder"
+id = "arc155_d"
+url = "https://atcoder.jp/contests/arc155/tasks/arc155_d"
+difficulty = "3001"
+
+[solutions.std]
+main = true

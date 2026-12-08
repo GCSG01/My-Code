@@ -1,0 +1,10 @@
+title = "[湖北省选模拟 2024] 沉玉谷 / jade"
+
+[[source]]
+platform = "luogu"
+id = "P10202"
+url = "https://www.luogu.com.cn/problem/P10202"
+difficulty = "7"
+
+[solutions.std]
+main = true
