@@ -1,4 +1,12 @@
 {
+  "clangd.enable": true,
+  "clangd.path": "/home/kre/.local/bin/clangd-guard",
+  "clangd.useScriptAsExecutable": true,
+  "clangd.arguments": [
+    "--background-index=false",
+    "-j=1",
+    "--malloc-trim"
+  ],
   "C_Cpp.default.compilerPath": "/usr/bin/g++",
   "C_Cpp.default.cppStandard": "c++20",
   "C_Cpp.default.defines": [
