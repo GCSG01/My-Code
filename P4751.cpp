@@ -1,105 +1,90 @@
 #include<bits/stdc++.h>
 using namespace std;
 const int N=1e6+5;
+inline void rd(int &x){
+	char c=getchar_unlocked();x=0;bool f=0;
+	while(c<'0'||c>'9')f|=c=='-',c=getchar_unlocked();
+	while(c>='0'&&c<='9')x=x*10+c-'0',c=getchar_unlocked();
+	f?x=-x:0;
+}
 int n,m,a[N];
 vector<int>g[N];
-int son[N],siz[N];
-int dfn[N],id[N];
-int top[N],ed[N];
-int fat[N];
-int cntv;
-int F[N][2];
+int siz[N],fat[N],son[N];
+int dfn[N],id[N],key[N];
 struct mat{
 	int a[2][2];
-	mat(){
+	inline void init(){
 		memset(a,-0x3f,sizeof a);
 	}
 	inline int * operator[](int x){return a[x];}
 	inline const int * operator[](int x)const{return a[x];}
 	inline mat operator*(mat b){
 		mat c;
-		for(int i=0;i<2;i++)
-			for(int j=0;j<2;j++)
-				c[i][j]=max({c[i][j],a[i][0]+b[0][j],a[i][1]+b[1][j]});
+		c[0][0]=max(a[0][0]+b[0][0],a[0][1]+b[1][0]);
+		c[0][1]=max(a[0][0]+b[0][1],a[0][1]+b[1][1]);
+		c[1][0]=max(a[1][0]+b[0][0],a[1][1]+b[1][0]);
+		c[1][1]=max(a[1][0]+b[0][1],a[1][1]+b[1][1]);
 		return c;
 	}
-}val[N],vec0;
-namespace segment_tree{
-	mat tr[N<<2];
-	#define ls p<<1
-	#define rs p<<1|1
-	#define mid ((l+r)>>1)
-	inline void push_up(int p){
-		tr[p]=tr[ls]*tr[rs];
+	inline int val(){
+		return max({a[0][0],a[0][1],a[1][0],a[1][1]});
 	}
-	void build(int l,int r,int p){
-		if(l==r)
-			return tr[p]=val[dfn[l]],void();
-		build(l,mid,ls),build(mid+1,r,rs),push_up(p);
+};
+int vis[N],stk[N],fa[N];
+int pt[N][2];
+mat w[N],mul[N];
+#define ls(P) pt[P][0]
+#define rs(P) pt[P][1]
+inline void add(int x,int y,int op){
+	w[x][1][0]+=mul[y].val()*op;
+	w[x][0][0]+=mul[y].val()*op;
+	w[x][0][1]+=max(mul[y][0][0],mul[y][1][0])*op;
+}
+inline void push_up(int x){
+	mat t=w[x];
+	if(ls(x))t=mul[ls(x)]*t;
+	if(rs(x))t=t*mul[rs(x)];
+	mul[x]=t;
+}
+inline int init(int l,int r){
+	if(l>r)return 0;
+	int sum=0;
+	for(int i=l;i<=r;i++)sum+=key[stk[i]];
+	for(int i=l,res=0;i<=r;i++){
+		int x=stk[i];res+=key[x];
+		if(res*2>=sum){
+			int rs=init(l,i-1),ls=init(i+1,r);
+			ls(x)=ls,rs(x)=rs,fa[ls]=fa[rs]=x,push_up(x);
+			return x;
+		}
 	}
-	void update(int l,int r,int p,int pos){
-		if(l==r)
-			return tr[p]=val[dfn[l]],void();
-		if(pos<=mid)update(l,mid,ls,pos);
-		else update(mid+1,r,rs,pos);
-		push_up(p);
-	}
-	mat query(int l,int r,int p,int ql,int qr){
-		if(ql>qr)return vec0;
-		if(ql<=l&&r<=qr)return tr[p];
-		if(qr<=mid)return query(l,mid,ls,ql,qr);
-		if(ql>mid)return query(mid+1,r,rs,ql,qr);
-		return query(l,mid,ls,ql,qr)*query(mid+1,r,rs,ql,qr);
-	}
+}
+int build(int x){
+	for(int i=x;i;i=son[i])vis[i]=1;
+	for(int i=x;i;i=son[i])
+		for(int y:g[i])
+			if(!vis[y]){
+				int tmp=build(y);
+				add(i,tmp,1),fa[tmp]=i;
+			}
+	int top=0;
+	for(int i=x;i;i=son[i])stk[++top]=i,key[i]=siz[i]-siz[son[i]];
+	return init(1,top);
+}
+void update(int x,int k){
+	w[x][0][1]+=k-a[x],a[x]=k;
+	for(;x;x=fa[x])
+		if(fa[x]&&ls(fa[x])!=x&&rs(fa[x])!=x){
+			int f=fa[x];
+			add(f,x,-1),push_up(x),add(f,x,1);
+		}
+		else push_up(x);
 }
 void dfs(int x,int fa){
 	siz[x]=1,fat[x]=fa;
 	for(int y:g[x])
 		if(y!=fa)
 			dfs(y,x),siz[x]+=siz[y],son[x]=siz[y]>siz[son[x]]?y:son[x];
-}
-void dfs2(int x,int fa,int Tp){
-	dfn[id[x]=++cntv]=x,top[x]=Tp;
-	ed[Tp]=max(ed[Tp],cntv);
-	F[x][0]=0,F[x][1]=a[x];
-	val[x][0][0]=val[x][0][1]=0;
-	val[x][1][0]=a[x];
-	if(son[x]){
-		dfs2(son[x],x,Tp);
-		F[x][0]+=max(F[son[x]][0],F[son[x]][1]);
-		F[x][1]+=F[son[x]][0];
-	}
-	for(int y:g[x])
-		if(y!=fa&&y!=son[x]){
-			dfs2(y,x,y);
-			F[x][0]+=max(F[y][0],F[y][1]);
-			F[x][1]+=F[y][0];
-			val[x][0][0]+=max(F[y][0], F[y][1]);
-			val[x][0][1]=val[x][0][0];
-			val[x][1][0]+=F[y][0];
-		}
-}
-void update(int x,int w){
-	val[x][1][0]+=w-a[x],a[x]=w;
-	while(x){
-		auto lst=segment_tree::query(1,n,1,id[top[x]],ed[top[x]]);
-		segment_tree::update(1,n,1,id[x]);
-		auto now=segment_tree::query(1,n,1,id[top[x]],ed[top[x]]);
-		x=fat[top[x]];
-		val[x][0][0]+=max(now[0][0],now[1][0])-max(lst[0][0],lst[1][0]);
-		val[x][0][1]=val[x][0][0];
-		val[x][1][0]+=now[0][0]-lst[0][0];
-	}
-}
-inline void rd(int &x){
-	char c=getchar_unlocked();x=0;
-	bool f=0;
-	while(c<'0'||c>'9')f|=c=='-',c=getchar_unlocked();
-	while(c>='0'&&c<='9')x=x*10+c-'0',c=getchar_unlocked();
-	f?x=-x:0;
-}
-inline void print(int x){
-	if(x>9)print(x/10);putchar(x%10+'0');
 }
 signed main(){
 	ios::sync_with_stdio(0);cin.tie(0);
@@ -108,13 +93,12 @@ signed main(){
 	for(int i=1,u,v;i<n;i++)
 		rd(u),rd(v),g[u].push_back(v),g[v].push_back(u);
 	dfs(1,0);
-	dfs2(1,0,1);
-	segment_tree::build(1,n,1);
-	int lst=0;
+	mul[0].init(),mul[0][0][0]=mul[0][1][1]=0;
+	for(int i=1;i<=n;i++)w[i].init(),w[i][0][1]=a[i],w[i][0][0]=w[i][1][0]=0;
+	int root=build(1),lst=0;
 	while(m--){
-		int x,w;rd(x),rd(w);
+		int x,w;rd(x),rd(w),x^=lst;
 		update(x,w);
-		auto res=segment_tree::query(1,n,1,id[1],ed[1]);
-		cout<<(lst=max(res[0][0],res[1][0]))<<"\n";
+		cout<<(lst=mul[root].val())<<"\n";
 	}
 }

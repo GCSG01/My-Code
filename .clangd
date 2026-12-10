@@ -1,8 +1,12 @@
+# CompileFlags:
+#   Compiler: /usr/bin/g++
+#   Add:
+#     - -std=c++20
+#     - -DLOCAL
+#     - -Wall
+#     - -Wextra
+    # - -I/home/kre/学习资料/My-Code/snippets
+# CompileFlags:
+#   Add: [-std=c++20, -DLOCAL, -I/home/kre/code/snippets]
 CompileFlags:
-  Compiler: /usr/bin/g++
-  Add:
-    - -std=c++20
-    - -DLOCAL
-    - -Wall
-    - -Wextra
-    - -I/home/kre/学习资料/My-Code/snippets
+  Add: [-std=c++20, -DLOCAL]
