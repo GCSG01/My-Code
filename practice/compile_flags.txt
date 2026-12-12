@@ -1,0 +1,5 @@
+-std=c++20
+-DLOCAL
+-Wall
+-Wextra
+-I/home/kre/学习资料/My-Code/snippets

@@ -1,0 +1,13 @@
+{
+  "C_Cpp.default.compilerPath": "/usr/bin/g++",
+  "C_Cpp.default.cppStandard": "c++20",
+  "C_Cpp.default.defines": [
+    "LOCAL"
+  ],
+  "C_Cpp.default.includePath": [
+    "/home/kre/学习资料/My-Code/snippets"
+  ],
+  "files.associations": {
+    "*.cpp": "cpp"
+  }
+}
