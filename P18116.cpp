@@ -1,13 +1,7 @@
 #include<bits/stdc++.h>
 #define int long long
 using namespace std;
-const int N=5e5+5;
-int T,n,q,a[N],x[N];
-array<int,4>g[N];
-int ansnow[N];
-int pres[N],sum[N];
-int baoli();
-int solve();
+const int N=1e6+5;
 inline void rd(int &x){
 	char c=getchar_unlocked();x=0;
 	bool f=0;
@@ -16,98 +10,75 @@ inline void rd(int &x){
 	f?x=-x:0;
 }
 inline void print(int x){
-	if(x>9)print(x/10);putchar(x%10+'0');
+	if(x>9)print(x/10);putchar_unlocked(x%10+'0');
+}
+int n,q,a[N],x[N],sum[N];
+int pre[N],nxt[N];
+void build(){
+	vector<int>stk;
+	for(int i=1;i<=n;i++){
+		while(!stk.empty()&&a[stk.back()]<=a[i])stk.pop_back();
+		pre[i]=0,stk.push_back(i);
+		if(stk.size()<=1)continue;
+		int l=0,r=stk.size()-2;
+		while(l<=r){
+			int mid=(l+r)>>1;
+			if(a[stk[mid]]>=a[i]*2)l=mid+1,pre[i]=stk[mid];
+			else r=mid-1;
+		}
+	}stk.clear();
+	for(int i=n;i>=1;i--){
+		while(!stk.empty()&&a[stk.back()]<=a[i])stk.pop_back();
+		nxt[i]=n+1,stk.push_back(i);
+		if(stk.size()<=1)continue;
+		int l=0,r=stk.size()-2;
+		while(l<=r){
+			int mid=(l+r)>>1;
+			if(a[stk[mid]]>=a[i]*2)l=mid+1,nxt[i]=stk[mid];
+			else r=mid-1;
+		}
+	}
+	for(int i=1;i<=n;i++)
+		sum[i]=sum[i-1]+a[i];
+}
+int query(int b,int y,int r){
+	int it=lower_bound(x+1,x+n+1,y)-x,ll=it-1,rr=it;
+	int ans=b,now=0,flag=1;
+	while(1){
+		int pos=flag?rr:ll,d=abs(x[pos]-y);
+		if(pos<1||pos>n||now+d>r)break;
+		now+=d,y=x[pos];
+		if(ans<a[pos]){
+			int j=flag?ll:rr;
+			if(j<1||j>n||ans<a[j])break;
+			flag^=1;
+			continue;
+		}
+		int it=flag?nxt[pos]-1:pre[pos]+1;
+		if(flag){
+			if(now+x[it]-y>r)
+				it=upper_bound(x+pos,x+it+1,y+r-now)-x-1;
+			ans+=sum[it]-sum[pos-1],rr=it+1;
+		}
+		else{
+			if(now+y-x[it]>r)
+				it=lower_bound(x+it,x+pos+1,y-r+now)-x;
+			ans+=sum[pos]-sum[it-1],ll=it-1;
+		}
+		now+=abs(x[it]-y),y=x[it];
+	}
+	return ans;
+}
+void solve(){
+	rd(n),rd(q);
+	for(int i=1;i<=n;i++)rd(a[i]);
+	for(int i=1;i<=n;i++)rd(x[i]);
+	build();
+	while(q--){
+		int b,y,r;rd(b),rd(y),rd(r),print(query(b,y,r)),putchar_unlocked(' ');
+	}puts("");
 }
 signed main(){
-    // ios::sync_with_stdio(0);cin.tie(0);
-    // freopen("brave.in","r",stdin);
-    // freopen("brave.out","w",stdout);
-	int cid;rd(cid),rd(T);
-    if(cid<=12)return baoli();
-    if(cid<=17)return solve();
-    return baoli();
-    // while(T--){
-    //     cin>>n>>q;
-    //     for(int i=1;i<=n;i++)cin>>a[i];
-    //     for(int i=1;i<=n;i++)cin>>x[i];
-    //     for(int i=1;i<=q;i++)cin>>e[i][0]>>e[i][1]>>e[i][2],e[i][3]=i;
-    //     sort(e+1,e+q+1,[](auto A,auto B){return A[0]<B[0];});
-    //     vector<array<int,2>>lis;
-    //     int l=0,r=n,ans=0;
-    //     while(l<=r){
-    //         int mid=(l+r)>>1;
-    //         if(x[mid]<e[1][1])l=mid+1,ans=mid;
-    //         else r=mid-1;
-    //     }
-    //     l=ans,r=ans+1;
-    //     for(int i=1;i<=q;i++){
-    //         int b=e[i][0],y=e[i][1],t=e[i][2],id=e[i][3];
-    //     }
-    // }
-}
-int solve(){
-    while(T--){//对齐到从 x_1-1 出发
-        // cin>>n>>q;
-		rd(n),rd(q);
-        for(int i=1;i<=n;i++)rd(a[i]),sum[i]=sum[i-1]+a[i];
-        for(int i=1;i<=n;i++)rd(x[i]);
-        for(int i=1;i<=n;i++)pres[i]=max(pres[i-1],2*a[i]-sum[i]);
-        while(q--){
-            int b,y,t;rd(b),rd(y),rd(t);
-            t-=x[1]-1-y,y=x[1]-1;
-            if(t<0){
-				print(b),putchar(' ');continue;
-            }
-            int l=1,r=n,ans=0;
-            while(l<=r){
-                int mid=(l+r)>>1;
-                if(x[mid]-y<=t)l=mid+1,ans=mid;
-                else r=mid-1;
-            }
-            l=0,r=ans,ans=0;
-            while(l<=r){
-                int mid=(l+r)>>1;
-                if(pres[mid]<=b)l=mid+1,ans=mid;
-                else r=mid-1;
-            }
-            print(b+sum[ans]),putchar(' ');
-        }
-        puts("");
-    }return 0;
-}
-int baoli(){
-    while(T--){
-        rd(n),rd(q),x[0]=-1e9-1;
-        for(int i=1;i<=n;i++)rd(a[i]);
-        for(int i=1;i<=n;i++)rd(x[i]);
-        while(q--){
-            int b,y,t;rd(b),rd(y),rd(t);
-            int l=0,r=n,ans=0;
-            while(l<=r){
-                int mid=(l+r)>>1;
-                if(x[mid]<y)l=mid+1,ans=mid;
-                else r=mid-1;
-            }
-            l=ans,r=ans+1;
-            while(t&&r<=n){
-                bool flag=0;
-                t-=x[r]-y,y=x[r];
-                if(t<0)break;
-                if(b>=a[r])b+=a[r++],flag=1;
-                else{
-                    while(t){
-                        t-=y-x[l],y=x[l];
-                        if(t<0)break;
-                        if(b>=a[l])b+=a[l--],flag=1;
-                        else break;
-                        if(l<=0)break;
-                    }
-                    if(l<=0)break;
-                }
-                if(!flag)break;
-            }
-			print(b),putchar(' ');
-        }
-        puts("");
-    }return 0;
+	int cid,t;rd(cid),rd(t);
+	while(t--)solve();
 }
